@@ -3511,3 +3511,25 @@ def test_complete_admin_task_of_other_new_hire(
     assert response.status_code == 200
     admin_task_own.refresh_from_db()
     assert admin_task_own.completed
+
+
+@pytest.mark.django_db
+def test_new_hire_extra_info_requires_admin_or_manager_of_new_hire(
+    client, manager_factory, new_hire_factory
+):
+    manager1 = manager_factory()
+    manager2 = manager_factory()
+    new_hire1 = new_hire_factory(manager=manager1)
+    url = reverse("people:new_hire_extra_info", args=[new_hire1.id])
+
+    # a manager who is not the manager of this new hire may not read or write it
+    client.force_login(manager2)
+    response = client.get(url)
+    assert response.status_code == 403
+    response = client.post(url, data={})
+    assert response.status_code == 403
+
+    # the manager of the new hire may
+    client.force_login(manager1)
+    response = client.get(url)
+    assert response.status_code == 200

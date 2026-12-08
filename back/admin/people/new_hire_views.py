@@ -358,9 +358,9 @@ class NewHireMigrateToNormalAccountView(IsAdminOrNewHireManagerMixin, View):
 
 
 class NewHireExtraInfoUpdateView(
-    UpdateView,
     IsAdminOrNewHireManagerMixin,
     SuccessMessageMixin,
+    UpdateView,
 ):
     template_name = "token_create.html"
     form_class = IntegrationExtraUserInfoForm
