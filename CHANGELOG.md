@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.5.3 (2026-12-09)
+* Fix "Due on today" headings on the new hire to do page (#690)
+* Fix header image mobile size (#691)
+* docs(readme): add Simafri to the Deployment section (#692)
+* docs(readme): add Appdonia to the Deployment section (#693)
+* docs: add Weeny Cloud deployment for ChiefOnboarding (#694)
+* SECURITY VULNERABILITY: Check permissions before dispatching the new hire extra info view (#695) - found and patched by Peter Wilfahrt (GitHub: p-w, Web: https://pw.is)
+
 ## v2.5.2 (2026-11-08)
 * Set guard_cycle and polling to higher values to make it less resource hungry (#689)
 * Refresh reporting row based instead of cell based (#688)
