@@ -1,0 +1,3773 @@
+# Swedish (sv) translation for ChiefOnboarding
+# Copyright (C) 2026 ChiefOnboarding contributors
+# This file is distributed under the same license as the ChiefOnboarding package.
+# Infraverket.eu (Claes Norin / Norin Media AB), 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ChiefOnboarding\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-18 14:16+0000\n"
+"PO-Revision-Date: 2026-12-18 14:24+0000\n"
+"Last-Translator: Infraverket.eu <https://infraverket.eu>\n"
+"Language-Team: Swedish <https://github.com/Infraverket>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: admin/admin_tasks/emails.py:9
+msgid "Can you please do this for me?"
+msgstr "Kan du göra det här åt mig?"
+
+#: admin/admin_tasks/emails.py:16
+#, python-format
+msgid "Hi! Could you please help me with this? It's for our new hire %(name)s"
+msgstr "Hej! Kan du hjälpa mig med det här? Det gäller vår nyanställda %(name)s"
+
+#: admin/admin_tasks/emails.py:42
+msgid "A task has been assigned to you!"
+msgstr "En uppgift har tilldelats dig!"
+
+#: admin/admin_tasks/emails.py:48
+#, python-format
+msgid "This is about task: %(title)s for %(new_hire)s"
+msgstr "Det gäller uppgiften: %(title)s för %(new_hire)s"
+
+#: admin/admin_tasks/emails.py:59
+msgid "Last message: "
+msgstr "Senaste meddelande: "
+
+#: admin/admin_tasks/emails.py:80
+#, python-format
+msgid "Someone added something to task: %(task_name)s"
+msgstr "Någon har lagt till något på uppgiften: %(task_name)s"
+
+#: admin/admin_tasks/emails.py:88
+#, python-format
+msgid "Hi %(name)s"
+msgstr "Hej %(name)s"
+
+#: admin/admin_tasks/emails.py:96
+msgid "One of your todo items has been updated by someone else. Here is the message:"
+msgstr "En av dina att göra-uppgifter har uppdaterats av någon annan. Här är meddelandet:"
+
+#: admin/admin_tasks/forms.py:31 admin/sequences/models.py:478
+msgid "Comment"
+msgstr "Kommentar"
+
+#: admin/admin_tasks/forms.py:33 admin/admin_tasks/models.py:76
+#: users/models.py:117
+msgid "New hire"
+msgstr "Nyanställd"
+
+#: admin/admin_tasks/forms.py:36 admin/admin_tasks/models.py:82
+#: admin/hardware/models.py:20
+#: admin/people/templates/new_hire_admin_tasks.html:21
+#: admin/people/templates/new_hire_admin_tasks.html:76
+#: admin/sequences/models.py:482 admin/sequences/models.py:582
+msgid "Assigned to"
+msgstr "Tilldelad till"
+
+#: admin/admin_tasks/forms.py:39 admin/admin_tasks/models.py:95
+#: admin/sequences/models.py:500
+msgid "Slack user"
+msgstr "Slack-användare"
+
+#: admin/admin_tasks/forms.py:42 admin/admin_tasks/models.py:105
+#: admin/appointments/forms.py:14 admin/appointments/models.py:13
+#: admin/people/templates/offboarding_detail.html:86
+msgid "Date"
+msgstr "Datum"
+
+#: admin/admin_tasks/models.py:65
+msgid "Low"
+msgstr "Låg"
+
+#: admin/admin_tasks/models.py:66
+msgid "Medium"
+msgstr "Medel"
+
+#: admin/admin_tasks/models.py:67
+msgid "High"
+msgstr "Hög"
+
+#: admin/admin_tasks/models.py:70 admin/sequences/models.py:472
+msgid "No"
+msgstr "Nej"
+
+#: admin/admin_tasks/models.py:71 admin/admin_tasks/models.py:102
+#: admin/people/templates/_import_user_table.html:10
+#: admin/sequences/models.py:280 admin/sequences/models.py:473
+#: admin/sequences/models.py:507 new_hire/templates/_colleague_intro.html:20
+#: new_hire/templates/_new_hire_colleagues_search.html:20
+#: new_hire/templates/_new_hire_colleagues_search.html:51 users/models.py:124
+msgid "Email"
+msgstr "E-post"
+
+#: admin/admin_tasks/models.py:72 admin/sequences/models.py:281
+#: admin/sequences/models.py:474 admin/settings/views.py:85
+msgid "Slack"
+msgstr "Slack"
+
+#: admin/admin_tasks/models.py:88
+#: admin/integrations/templates/manifest_test/_name_desc_form.html:11
+#: admin/integrations/templates/tracker_list.html:12
+#: admin/people/templates/add_hardware.html:17
+#: admin/people/templates/add_resources.html:12
+#: admin/people/templates/colleagues.html:34
+#: admin/people/templates/new_hire_add_task.html:13
+#: admin/people/templates/new_hires.html:11
+#: admin/people/templates/offboarding.html:11 admin/sequences/models.py:42
+#: admin/sequences/models.py:291 admin/sequences/models.py:476
+#: admin/sequences/templates/sequence.html:34
+#: admin/settings/templates/settings_admins.html:10
+#: admin/to_do/templates/templates.html:12 organization/forms.py:12
+#: organization/models.py:26 organization/models.py:236
+#: organization/templates/search_results.html:35
+msgid "Name"
+msgstr "Namn"
+
+#: admin/admin_tasks/models.py:90
+msgid "Send email or text to extra user?"
+msgstr "Skicka e-post eller sms till en extra användare?"
+
+#: admin/admin_tasks/models.py:104
+msgid "Completed"
+msgstr "Slutförd"
+
+#: admin/admin_tasks/models.py:107 admin/sequences/models.py:511
+msgid "Priority"
+msgstr "Prioritet"
+
+#: admin/admin_tasks/models.py:113
+msgid "If generated through a sequence, then this will be filled"
+msgstr "Fylls i automatiskt om uppgiften har skapats via en sekvens"
+
+#: admin/admin_tasks/models.py:119
+msgid "Only set if generated based on a manual integration."
+msgstr "Anges endast om uppgiften har skapats utifrån en manuell integration."
+
+#: admin/admin_tasks/models.py:125
+msgid "Only set if generated based on hardware."
+msgstr "Anges endast om uppgiften har skapats utifrån hårdvara."
+
+#: admin/admin_tasks/models.py:144
+#, python-format
+msgid ""
+"%(name_assigned_to)s needs your help with this task:\n"
+"*%(task_name)s*\n"
+"_%(comment)s_"
+msgstr ""
+"%(name_assigned_to)s behöver din hjälp med den här uppgiften:\n"
+"*%(task_name)s*\n"
+"_%(comment)s_"
+
+#: admin/admin_tasks/models.py:156 admin/admin_tasks/models.py:189
+#: admin/admin_tasks/models.py:277
+msgid "I have completed this"
+msgstr "Jag har slutfört detta"
+
+#: admin/admin_tasks/models.py:174
+#, python-format
+msgid ""
+"_%(comment)s_\n"
+" by _%(name)s_"
+msgstr ""
+"_%(comment)s_\n"
+" av _%(name)s_"
+
+#: admin/admin_tasks/models.py:179
+#, python-format
+msgid ""
+"You have just been assigned to *%(title)s* for *%(name)s*\n"
+msgstr ""
+"Du har precis tilldelats *%(title)s* för *%(name)s*\n"
+
+#: admin/admin_tasks/models.py:200
+msgid "New assigned task!"
+msgstr "Ny tilldelad uppgift!"
+
+#: admin/admin_tasks/models.py:265
+#, python-format
+msgid ""
+"%(name)s added a message to your task:\n"
+"*%(task_title)s*\n"
+"_%(comment)s_"
+msgstr ""
+"%(name)s lade till ett meddelande på din uppgift:\n"
+"*%(task_title)s*\n"
+"_%(comment)s_"
+
+#: admin/admin_tasks/templates/admin_tasks_all.html:8
+#: users/templates/admin_base.html:152
+msgid "All tasks"
+msgstr "Alla uppgifter"
+
+#: admin/admin_tasks/templates/admin_tasks_all.html:13
+#: admin/admin_tasks/templates/admin_tasks_yours.html:13
+msgid "For new hire"
+msgstr "För nyanställd"
+
+#: admin/admin_tasks/templates/admin_tasks_all.html:14
+#: admin/admin_tasks/templates/admin_tasks_yours.html:14
+#: admin/people/templates/new_hire_admin_tasks.html:22
+#: admin/people/templates/new_hire_admin_tasks.html:77
+msgid "Task"
+msgstr "Uppgift"
+
+#: admin/admin_tasks/templates/admin_tasks_all.html:15
+#: admin/admin_tasks/templates/admin_tasks_yours.html:15
+#: admin/people/templates/new_hire_admin_tasks.html:23
+msgid "Due in"
+msgstr "Förfaller"
+
+#: admin/admin_tasks/templates/admin_tasks_all.html:30
+#: admin/admin_tasks/templates/admin_tasks_yours.html:30
+#: admin/people/templates/new_hire_admin_tasks.html:39
+msgid "No deadline set"
+msgstr "Ingen deadline angiven"
+
+#: admin/admin_tasks/templates/admin_tasks_all.html:46
+#: admin/people/templates/new_hire_admin_tasks.html:57
+msgid "There are no open items"
+msgstr "Det finns inga öppna uppgifter"
+
+#: admin/admin_tasks/templates/admin_tasks_create.html:13
+#: admin/integrations/views.py:47
+#: admin/introductions/templates/intro_update.html:31
+#: admin/resources/templates/resource_update.html:30
+#: admin/templates/templates/template_update.html:29
+msgid "Create"
+msgstr "Skapa"
+
+#: admin/admin_tasks/templates/admin_tasks_detail.html:9
+#: admin/people/templates/new_hire_progress.html:73
+#: new_hire/templates/new_hire_resource_detail.html:21 slack_bot/views.py:684
+msgid "Complete"
+msgstr "Slutför"
+
+#: admin/admin_tasks/templates/admin_tasks_detail.html:26
+#: admin/integrations/templates/manifest_test/_update_execute.html:6
+#: admin/integrations/views.py:66 admin/integrations/views.py:107
+#: admin/introductions/templates/intro_update.html:31 admin/people/forms.py:228
+#: admin/people/new_hire_views.py:379
+#: admin/people/templates/new_hire_notes.html:19
+#: admin/resources/templates/resource_update.html:30
+#: admin/settings/templates/org_welcome_message_update.html:26
+#: admin/settings/templates/personal_language_update.html:13
+#: admin/settings/templates/settings_google_login_setup.html:12
+#: admin/templates/templates/template_update.html:29
+msgid "Update"
+msgstr "Uppdatera"
+
+#: admin/admin_tasks/templates/admin_tasks_detail.html:37
+msgid "Add comment"
+msgstr "Lägg till kommentar"
+
+#: admin/admin_tasks/templates/admin_tasks_detail.html:44
+#: admin/sequences/templates/_item_form.html:12
+#: admin/settings/templates/token_create.html:17
+#: admin/settings/templates/update_initial_data_form.html:18
+#: new_hire/templates/_content.html:118
+#: new_hire/templates/_question_form.html:6 slack_bot/views.py:740
+msgid "Submit"
+msgstr "Skicka"
+
+#: admin/admin_tasks/templates/admin_tasks_detail.html:52
+msgid "Comments"
+msgstr "Kommentarer"
+
+#: admin/admin_tasks/templates/admin_tasks_detail.html:68
+msgid "There are no comments yet"
+msgstr "Det finns inga kommentarer ännu"
+
+#: admin/admin_tasks/templates/admin_tasks_yours.html:8
+#: users/templates/admin_base.html:149
+msgid "Your tasks"
+msgstr "Dina uppgifter"
+
+#: admin/admin_tasks/templates/admin_tasks_yours.html:39
+#: admin/people/templates/colleagues.html:56
+#: admin/people/templates/new_hire_admin_tasks.html:50
+#: admin/people/templates/new_hires.html:38
+#: admin/people/templates/offboarding.html:31
+#: admin/to_do/templates/templates.html:24
+#: new_hire/templates/_new_hire_to_do_item.html:13
+#: organization/templates/search_results.html:50
+msgid "View"
+msgstr "Visa"
+
+#: admin/admin_tasks/templates/admin_tasks_yours.html:46
+msgid " There are no open items"
+msgstr " Det finns inga öppna uppgifter"
+
+#: admin/admin_tasks/views.py:77
+msgid "Task has been created"
+msgstr "Uppgiften har skapats"
+
+#: admin/admin_tasks/views.py:102
+msgid "New task"
+msgstr "Ny uppgift"
+
+#: admin/admin_tasks/views.py:103 admin/admin_tasks/views.py:127
+#: admin/people/templates/_new_hire_menu.html:65 new_hire/views.py:85
+#: users/templates/admin_base.html:144
+msgid "Tasks"
+msgstr "Uppgifter"
+
+#: admin/admin_tasks/views.py:110
+msgid "Task has been updated"
+msgstr "Uppgiften har uppdaterats"
+
+#: admin/admin_tasks/views.py:126
+#, python-format
+msgid "Task: %(name)s"
+msgstr "Uppgift: %(name)s"
+
+#: admin/admin_tasks/views.py:151
+msgid "Comment has been posted"
+msgstr "Kommentaren har publicerats"
+
+#: admin/appointments/forms.py:55 admin/appointments/forms.py:58
+#: admin/appointments/forms.py:60 admin/hardware/forms.py:53
+#: admin/people/forms.py:422 admin/sequences/forms.py:228
+msgid "This field is required"
+msgstr "Det här fältet är obligatoriskt"
+
+#: admin/appointments/models.py:11 admin/badges/models.py:15
+#: admin/hardware/models.py:18 admin/preboarding/models.py:11
+#: admin/sequences/models.py:292 admin/sequences/models.py:293
+#: admin/to_do/models.py:11
+msgid "Content"
+msgstr "Innehåll"
+
+#: admin/appointments/models.py:12
+msgid "Time"
+msgstr "Tid"
+
+#: admin/appointments/models.py:14
+msgid "Fixed date"
+msgstr "Fast datum"
+
+#: admin/appointments/models.py:15
+msgid "On day"
+msgstr "På dag"
+
+#: admin/appointments/views.py:21
+msgid "Appointment items"
+msgstr "Möten"
+
+#: admin/appointments/views.py:22 admin/appointments/views.py:36
+#: admin/appointments/views.py:50 admin/badges/views.py:36
+#: admin/badges/views.py:50 admin/hardware/views.py:21
+#: admin/hardware/views.py:35 admin/hardware/views.py:49
+#: admin/introductions/views.py:24 admin/introductions/views.py:38
+#: admin/introductions/views.py:62 admin/preboarding/views.py:22
+#: admin/preboarding/views.py:36 admin/preboarding/views.py:50
+#: admin/resources/views.py:22 admin/resources/views.py:36
+#: admin/resources/views.py:50 admin/to_do/views.py:22 admin/to_do/views.py:36
+#: admin/to_do/views.py:50
+msgid "templates"
+msgstr "Mallar"
+
+#: admin/appointments/views.py:31 admin/appointments/views.py:45
+msgid "Appointment item has been updated"
+msgstr "Mötet har uppdaterats"
+
+#: admin/appointments/views.py:35
+msgid "Create appointment item"
+msgstr "Skapa möte"
+
+#: admin/appointments/views.py:49
+msgid "Update appointment item"
+msgstr "Uppdatera möte"
+
+#: admin/appointments/views.py:57
+msgid "Appointment item has been removed"
+msgstr "Mötet har tagits bort"
+
+#: admin/badges/models.py:13
+msgid "Image"
+msgstr "Bild"
+
+#: admin/badges/views.py:31
+msgid "badge item has been updated"
+msgstr "Utmärkelsen har uppdaterats"
+
+#: admin/badges/views.py:35
+msgid "Create badge item"
+msgstr "Skapa utmärkelse"
+
+#: admin/badges/views.py:45
+msgid "Badge item has been updated"
+msgstr "Utmärkelsen har uppdaterats"
+
+#: admin/badges/views.py:49
+msgid "Update badge item"
+msgstr "Uppdatera utmärkelse"
+
+#: admin/badges/views.py:57
+msgid "badge item has been removed"
+msgstr "Utmärkelsen har tagits bort"
+
+#: admin/hardware/models.py:14 admin/people/forms.py:35
+#: admin/people/forms.py:165 admin/sequences/models.py:286
+#: admin/sequences/models.py:467 admin/sequences/models.py:575
+#: admin/settings/forms.py:157 admin/settings/forms.py:170 users/models.py:119
+#: users/models.py:190
+msgid "Manager"
+msgstr "Chef"
+
+#: admin/hardware/models.py:15 admin/people/forms.py:31
+#: admin/people/forms.py:159 admin/sequences/models.py:287
+#: admin/sequences/models.py:468 admin/sequences/models.py:576
+#: users/models.py:183
+msgid "Buddy"
+msgstr "Fadder"
+
+#: admin/hardware/models.py:16 admin/integrations/models.py:168
+#: admin/sequences/models.py:288 admin/sequences/models.py:469
+#: admin/sequences/models.py:577
+msgid "Custom"
+msgstr "Anpassad"
+
+#: admin/hardware/models.py:25
+msgid "Leave empty to automatically remove/add hardware without notifications."
+msgstr "Lämna tomt för att automatiskt ta bort eller lägga till hårdvara utan aviseringar."
+
+#: admin/hardware/models.py:30 admin/sequences/models.py:488
+#: admin/sequences/models.py:592
+msgid "Pick user"
+msgstr "Välj användare"
+
+#: admin/hardware/models.py:70
+#, python-format
+msgid "Send hardware to new hire (%(new_hire)s): %(name)s"
+msgstr "Skicka hårdvara till nyanställd (%(new_hire)s): %(name)s"
+
+#: admin/hardware/models.py:74
+#, python-format
+msgid "Reclaim hardware from employee (%(new_hire)s): %(name)s"
+msgstr "Återta hårdvara från medarbetare (%(new_hire)s): %(name)s"
+
+#: admin/hardware/views.py:20
+msgid "Hardware items"
+msgstr "Hårdvaruobjekt"
+
+#: admin/hardware/views.py:30
+msgid "Hardware item has been created"
+msgstr "Hårdvaruobjektet har skapats"
+
+#: admin/hardware/views.py:34
+msgid "Create hardware item"
+msgstr "Skapa hårdvaruobjekt"
+
+#: admin/hardware/views.py:44
+msgid "Hardware item has been updated"
+msgstr "Hårdvaruobjektet har uppdaterats"
+
+#: admin/hardware/views.py:48
+msgid "Update hardware item"
+msgstr "Uppdatera hårdvaruobjekt"
+
+#: admin/hardware/views.py:56
+msgid "Hardware item has been removed"
+msgstr "Hårdvaruobjektet har tagits bort"
+
+#: admin/integrations/builder_forms.py:40
+#: admin/integrations/builder_forms.py:397
+#: admin/integrations/builder_forms.py:446
+msgid "This value can be used in the other calls. Please do not use spaces or weird characters. A single word in capitals is prefered."
+msgstr "Det här värdet kan användas i andra anrop. Använd inte mellanslag eller specialtecken. Ett enda ord med versaler rekommenderas."
+
+#: admin/integrations/builder_forms.py:45
+msgid "The form label shown to the admin"
+msgstr "Formuläretiketten som visas för administratören"
+
+#: admin/integrations/builder_forms.py:51
+msgid "If you choose choice, you will be able to set the options yourself OR fetch from an external url."
+msgstr "Om du väljer 'choice' kan du ange alternativen själv eller hämta dem från en extern URL."
+
+#: admin/integrations/builder_forms.py:63
+msgid "Use only if you set type to 'choice'. This is for fixed items (if you don't want to fetch from a URL)"
+msgstr "Använd endast om du har angett typen 'choice'. Detta gäller fasta alternativ (om du inte vill hämta från en URL)."
+
+#: admin/integrations/builder_forms.py:71
+#: admin/integrations/builder_forms.py:179
+msgid "The url it should fetch the options from."
+msgstr "URL:en som alternativen ska hämtas från."
+
+#: admin/integrations/builder_forms.py:83
+#: admin/integrations/builder_forms.py:192
+#: admin/integrations/builder_forms.py:347
+#: admin/integrations/builder_forms.py:494
+#: admin/integrations/templates/manifest_test/_method.html:4
+msgid "Request method"
+msgstr "Anropsmetod"
+
+#: admin/integrations/builder_forms.py:89
+#: admin/integrations/builder_forms.py:199
+#: admin/integrations/builder_forms.py:503
+msgid "Check this if the data should be send as json. When unchecked, it's send as a string."
+msgstr "Markera det här om data ska skickas som JSON. Om rutan är omarkerad skickas det som en textsträng."
+
+#: admin/integrations/builder_forms.py:95
+#: admin/integrations/builder_forms.py:209
+#: admin/integrations/builder_forms.py:242
+#: admin/integrations/builder_forms.py:359
+#: admin/integrations/builder_forms.py:509
+msgid "(optionally) This will overwrite the default headers."
+msgstr "(Valfritt) Skriver över standardhuvudena."
+
+#: admin/integrations/builder_forms.py:102
+#: admin/integrations/builder_forms.py:274
+msgid "The property it should use from the response of the url if you need to go deeper into the result."
+msgstr "Egenskapen som ska användas från svaret på URL:en om du behöver gå djupare in i resultatet."
+
+#: admin/integrations/builder_forms.py:110
+msgid "The value it should take for using in other parts of the integration"
+msgstr "Värdet som ska användas i andra delar av integrationen"
+
+#: admin/integrations/builder_forms.py:117
+msgid "The name that should be displayed to the admin as an option."
+msgstr "Namnet som ska visas som ett alternativ för administratören."
+
+#: admin/integrations/builder_forms.py:256
+msgid "OAuth settings"
+msgstr "OAuth-inställningar"
+
+#: admin/integrations/builder_forms.py:280
+msgid "How to map the data to the user"
+msgstr "Hur data ska mappas till användaren"
+
+#: admin/integrations/builder_forms.py:287
+msgid "cron type schedule for running this in the background"
+msgstr "Cron-schema för att köra detta i bakgrunden"
+
+#: admin/integrations/builder_forms.py:292
+msgid "Paginated response: amount pages to fetch"
+msgstr "Paginerat svar: antal sidor att hämta"
+
+#: admin/integrations/builder_forms.py:294
+msgid "Maximum amount of page to fetch. It will stop earlier if there are no users found anymore."
+msgstr "Högsta antal sidor att hämta. Hämtningen avbryts tidigare om inga fler användare hittas."
+
+#: admin/integrations/builder_forms.py:300
+msgid "Paginated response: Next page token from"
+msgstr "Paginerat svar: Hämta token för nästa sida från"
+
+#: admin/integrations/builder_forms.py:303
+msgid "The place to look for the next page token. You can use the dot notation to do go deeper into the JSON. If it's not found, it will stop."
+msgstr "Var token för nästa sida ska hämtas. Du kan använda punktnotation för att gå djupare in i JSON-svaret. Om den inte hittas avbryts hämtningen."
+
+#: admin/integrations/builder_forms.py:309
+msgid "Paginated response: Next page url"
+msgstr "Paginerat svar: URL för nästa sida"
+
+#: admin/integrations/builder_forms.py:312
+msgid "A fixed url that will be used to fetch the new result in combination with the 'Next page token from'"
+msgstr "En fast URL som används för att hämta nästa resultat i kombination med 'Hämta token för nästa sida från'"
+
+#: admin/integrations/builder_forms.py:318
+msgid "Paginated response: Next page from"
+msgstr "Paginerat svar: Hämta nästa sida från"
+
+#: admin/integrations/builder_forms.py:321
+msgid "The place to look for the next page url (if not using 'next_page' and 'next_page_token_from'. You can use the dot notation to do go deeper into the JSON. If it's not found, it will stop."
+msgstr "Var URL för nästa sida ska hämtas (om du inte använder 'next_page' och 'next_page_token_from'). Du kan använda punktnotation för att gå djupare in i JSON-svaret. Om den inte hittas avbryts hämtningen."
+
+#: admin/integrations/builder_forms.py:335
+msgid "The url it should check"
+msgstr "URL:en som ska kontrolleras"
+
+#: admin/integrations/builder_forms.py:364
+msgid "(optionally) This is used to backfill data from current users."
+msgstr "(Valfritt) Används för att i efterhand fylla i data från befintliga användare."
+
+#: admin/integrations/builder_forms.py:404
+msgid "Type 'generate' if you want this value to be generated on the fly (different for each execution), will not need to be filled by a user"
+msgstr "Skriv 'generate' om du vill att värdet ska genereras automatiskt vid varje körning, utan att en användare behöver fylla i det"
+
+#: admin/integrations/builder_forms.py:409
+#: admin/integrations/builder_forms.py:453
+msgid "This will be shown under the input field for extra context"
+msgstr "Detta visas under inmatningsfältet som extra förklaring"
+
+#: admin/integrations/builder_forms.py:481
+msgid "The url it should trigger"
+msgstr "URL:en som ska anropas"
+
+#: admin/integrations/builder_forms.py:516
+msgid "(optionally) if you want to store data that's the request returns, then you can do that here."
+msgstr "(Valfritt) Om du vill spara data som begäran returnerar kan du ange det här."
+
+#: admin/integrations/builder_forms.py:522
+msgid "(optionally) set up a condition to block any further requests"
+msgstr "(Valfritt) Ange ett villkor för att blockera ytterligare förfrågningar"
+
+#: admin/integrations/builder_forms.py:529
+msgid "(optionally) rerun this request a specific amount of times until it passes"
+msgstr "(Valfritt) Kör om den här begäran ett visst antal gånger tills den lyckas"
+
+#: admin/integrations/builder_forms.py:537
+msgid "(optionally) if this request returns a file, then you can save it to use later"
+msgstr "(Valfritt) Om den här begäran returnerar en fil kan du spara den för senare användning"
+
+#: admin/integrations/builder_forms.py:544
+msgid "(optionally) if you want to use any of the previous files to submit"
+msgstr "(Valfritt) Om du vill skicka med någon av de tidigare sparade filerna"
+
+#: admin/integrations/builder_views.py:64
+msgid "Create new test integration"
+msgstr "Skapa ny testintegration"
+
+#: admin/integrations/builder_views.py:65
+#: admin/integrations/builder_views.py:100 admin/integrations/views.py:246
+#: admin/integrations/views.py:270
+msgid "integrations"
+msgstr "Integrationer"
+
+#: admin/integrations/builder_views.py:99
+msgid "Integration builder"
+msgstr "Integrationsbyggare"
+
+#: admin/integrations/builder_views.py:210
+msgid "Headers have been updated"
+msgstr "HTTP-huvudena har uppdaterats"
+
+#: admin/integrations/builder_views.py:239
+msgid "Exists check has been updated"
+msgstr "Existenskontrollen har uppdaterats"
+
+#: admin/integrations/builder_views.py:337
+msgid "Initial data item has been added"
+msgstr "Startdatafält har lagts till"
+
+#: admin/integrations/builder_views.py:387
+msgid "User info item has been added"
+msgstr "Användarinformationsfält har lagts till"
+
+#: admin/integrations/builder_views.py:579
+msgid "Oauth has been updated"
+msgstr "OAuth har uppdaterats"
+
+#: admin/integrations/builder_views.py:605
+msgid "Extract data has been updated"
+msgstr "Dataextraheringen har uppdaterats"
+
+#: admin/integrations/filters.py:21
+msgid "Search by name or email"
+msgstr "Sök på namn eller e-post"
+
+#: admin/integrations/filters.py:44
+msgid "Has access to dashboard/slack bot"
+msgstr "Har åtkomst till översikt/Slack-bot"
+
+#: admin/integrations/filters.py:54
+msgid "Apply"
+msgstr "Verkställ"
+
+#: admin/integrations/forms.py:138
+msgid "This is a manual integration, you will have to assign someone to create/remove it for this person."
+msgstr "Det här är en manuell integration, så du måste tilldela någon uppgiften att skapa eller ta bort den för den här personen."
+
+#: admin/integrations/forms.py:163
+msgid "You must select someone if you want someone custom"
+msgstr "Du måste välja en person om du väljer Anpassad"
+
+#: admin/integrations/mixins.py:36 admin/integrations/mixins.py:61
+#, python-format
+msgid "Notation '%(notation)s' not in %(response)s"
+msgstr "Notationen '%(notation)s' finns inte i %(response)s"
+
+#: admin/integrations/mixins.py:44
+#, python-format
+msgid "Response is not JSON: %(response)s"
+msgstr "Svaret är inte giltig JSON: %(response)s"
+
+#: admin/integrations/mixins.py:129
+#, python-format
+msgid "Paginated URL fetch: %(response)s"
+msgstr "Paginerad URL-hämtning: %(response)s"
+
+#: admin/integrations/models.py:55
+msgid "Run the execute part"
+msgstr "Utför körningsdelen"
+
+#: admin/integrations/models.py:56
+msgid "Check if user exists"
+msgstr "Kontrollera om användaren finns"
+
+#: admin/integrations/models.py:57
+msgid "Revoke user"
+msgstr "Återkalla användare"
+
+#: admin/integrations/models.py:167
+#: admin/settings/templates/settings_base.html:12
+#: admin/settings/templates/settings_integrations.html:16
+msgid "Slack bot"
+msgstr "Slack-bot"
+
+#: admin/integrations/models.py:171
+msgid "Provision user accounts or trigger webhooks"
+msgstr "Skapa användarkonton eller utlös webhooks"
+
+#: admin/integrations/models.py:172
+msgid "Sync users"
+msgstr "Synkronisera användare"
+
+#: admin/integrations/models.py:175
+msgid "Manual user account provisioning, no manifest required"
+msgstr "Manuell hantering av användarkonton, inget manifest krävs"
+
+#: admin/integrations/models.py:862 admin/integrations/models.py:867
+#, python-format
+msgid "***Secret value for %(name)s***"
+msgstr "***Hemligt värde för %(name)s***"
+
+#: admin/integrations/templates/_access_report_active.html:2
+msgid "Active"
+msgstr "Aktiv"
+
+#: admin/integrations/templates/_access_report_not_active.html:2
+msgid "Not Active"
+msgstr "Ej aktiv"
+
+#: admin/integrations/templates/access_report.html:10
+msgid "Refresh data"
+msgstr "Uppdatera data"
+
+#: admin/integrations/templates/access_report.html:14
+msgid "Download CSV"
+msgstr "Ladda ner CSV"
+
+#: admin/integrations/templates/access_report.html:33
+#: admin/integrations/templates/manifest_test.html:143
+#: admin/integrations/templates/tracker.html:13
+msgid "User"
+msgstr "Användare"
+
+#: admin/integrations/templates/access_report.html:44
+#: admin/people/templates/_import_user_table.html:45
+msgid "No users found"
+msgstr "Inga användare hittades"
+
+#: admin/integrations/templates/manifest_test.html:32
+#: admin/integrations/templates/manifest_test/form.html:4
+msgid "Form"
+msgstr "Formulär"
+
+#: admin/integrations/templates/manifest_test.html:36
+#: admin/integrations/templates/manifest_test/headers.html:9
+#: admin/integrations/templates/tracker_step_details.html:13
+msgid "Headers"
+msgstr "HTTP-huvuden"
+
+#: admin/integrations/templates/manifest_test.html:40
+#: admin/integrations/templates/manifest_test/exists.html:9
+msgid "Exists"
+msgstr "Existenskontroll"
+
+#: admin/integrations/templates/manifest_test.html:43
+#: admin/integrations/templates/manifest_test/revoke.html:4
+msgid "Revoke"
+msgstr "Återkalla"
+
+#: admin/integrations/templates/manifest_test.html:47
+#: admin/integrations/templates/manifest_test/initial_data_form.html:9
+msgid "Initial data form"
+msgstr "Formulär för startdata"
+
+#: admin/integrations/templates/manifest_test.html:51
+msgid "User specific info"
+msgstr "Användarspecifik information"
+
+#: admin/integrations/templates/manifest_test.html:55
+#: admin/integrations/templates/manifest_test/execute.html:4
+msgid "Execute"
+msgstr "Körning"
+
+#: admin/integrations/templates/manifest_test.html:58
+msgid "Oauth"
+msgstr "OAuth"
+
+#: admin/integrations/templates/manifest_test.html:62
+#: admin/integrations/templates/manifest_test/extract_data.html:9
+msgid "Extract data"
+msgstr "Extrahera data"
+
+#: admin/integrations/templates/manifest_test.html:86
+msgid "Sync users (won't affect real data)"
+msgstr "Synkronisera användare (påverkar inte riktiga data)"
+
+#: admin/integrations/templates/manifest_test.html:100
+msgid "Test form"
+msgstr "Testa formulär"
+
+#: admin/integrations/templates/manifest_test.html:110
+msgid "Test user exist"
+msgstr "Testa existenskontroll"
+
+#: admin/integrations/templates/manifest_test.html:120
+msgid "Test execute"
+msgstr "Testa körning"
+
+#: admin/integrations/templates/manifest_test.html:130
+msgid "Test revoke"
+msgstr "Testa återkallning"
+
+#: admin/integrations/templates/manifest_test.html:138
+msgid "No additional data needed"
+msgstr "Ingen ytterligare data behövs"
+
+#: admin/integrations/templates/manifest_test.html:140
+msgid "User and extra fields"
+msgstr "Användare och extrafält"
+
+#: admin/integrations/templates/manifest_test.html:141
+msgid "Please select a user to test this integration on and fill in extra fields if they need them"
+msgstr "Välj en användare att testa integrationen på och fyll i eventuella extrafält"
+
+#: admin/integrations/templates/manifest_test.html:153
+msgid "Extra user fields and form field values"
+msgstr "Extra användarfält och formulärvärden"
+
+#: admin/integrations/templates/manifest_test.html:156
+msgid "Fields that are defined under 'User specific info' and 'Form' can be specified here for the selected user (won't be saved)"
+msgstr "Fält som definieras under 'Användarspecifik information' och 'Formulär' kan anges här för den valda användaren (sparas inte)"
+
+#: admin/integrations/templates/manifest_test.html:164
+#: admin/integrations/templates/manifest_test/_key_value_form.html:5
+#: admin/integrations/templates/value_key_array_field.html:16
+msgid "Key"
+msgstr "Nyckel"
+
+#: admin/integrations/templates/manifest_test.html:172
+#: admin/integrations/templates/manifest_test/_key_value_form.html:11
+#: admin/integrations/templates/value_key_array_field.html:24
+msgid "Value"
+msgstr "Värde"
+
+#: admin/integrations/templates/manifest_test.html:185
+#: admin/integrations/templates/manifest_test/initial_data_form.html:29
+#: admin/integrations/templates/manifest_test/integer_list_field.html:32
+#: admin/integrations/templates/manifest_test/user_info_form.html:25
+#: admin/integrations/templates/value_key_array_field.html:40
+#: admin/people/templates/_toggle_button_hardware.html:7
+#: admin/people/templates/_toggle_button_new_hire_template.html:7
+#: admin/people/templates/_toggle_button_resources.html:7
+#: admin/settings/templates/slack_channel_create.html:34
+#: users/templates/admin_base.html:209
+msgid "Add"
+msgstr "Lägg till"
+
+#: admin/integrations/templates/manifest_test/_key_value_form.html:16
+#: admin/integrations/templates/manifest_test/_name_desc_form.html:22
+msgid "X"
+msgstr "X"
+
+#: admin/integrations/templates/manifest_test/_name_desc_form.html:5
+msgid "ID"
+msgstr "ID"
+
+#: admin/integrations/templates/manifest_test/_name_desc_form.html:17
+msgid "Description"
+msgstr "Beskrivning"
+
+#: admin/integrations/templates/manifest_test/execute.html:5
+msgid "This will run when the integration gets triggered."
+msgstr "Detta körs när integrationen utlöses."
+
+#: admin/integrations/templates/manifest_test/execute.html:12
+#: admin/integrations/templates/manifest_test/execute.html:15
+msgid "Add execute item"
+msgstr "Lägg till körningssteg"
+
+#: admin/integrations/templates/manifest_test/execute_disabled_form.html:8
+#: admin/integrations/templates/manifest_test/form_disabled_form.html:8
+#: admin/integrations/templates/manifest_test/revoke_disabled_form.html:8
+msgid "Edit"
+msgstr "Redigera"
+
+#: admin/integrations/templates/manifest_test/execute_disabled_form.html:11
+msgid "Are you sure you want to remove this item?"
+msgstr "Vill du ta bort det här objektet?"
+
+#: admin/integrations/templates/manifest_test/execute_disabled_form.html:12
+#: admin/integrations/templates/manifest_test/form_disabled_form.html:12
+#: admin/integrations/templates/manifest_test/initial_data_form.html:20
+#: admin/integrations/templates/manifest_test/revoke_disabled_form.html:12
+#: admin/integrations/templates/manifest_test/user_info_form.html:16
+#: admin/introductions/templates/intro_update.html:16
+#: admin/people/templates/colleague_update.html:13
+#: admin/people/templates/offboarding_detail.html:7
+#: admin/resources/templates/_chapter_options.html:36
+#: admin/resources/templates/resource_update.html:17
+#: admin/sequences/templates/_condition_line_item.html:30
+#: admin/sequences/templates/sequence.html:16
+#: admin/settings/templates/settings_admins.html:28
+#: admin/settings/templates/update_initial_data_form.html:41
+#: admin/templates/templates/template_update.html:16
+msgid "Delete"
+msgstr "Ta bort"
+
+#: admin/integrations/templates/manifest_test/exists.html:10
+msgid "Check if a user already exists in the third party service. Leave empty to ignore."
+msgstr "Kontrollera om en användare redan finns i tredjepartstjänsten. Lämna tomt för att hoppa över."
+
+#: admin/integrations/templates/manifest_test/exists.html:13
+msgid "Update exists"
+msgstr "Uppdatera existenskontroll"
+
+#: admin/integrations/templates/manifest_test/extract_data.html:10
+msgid "Additional data that is needed to parse the data to the users"
+msgstr "Ytterligare data som behövs för att koppla uppgifterna till användarna"
+
+#: admin/integrations/templates/manifest_test/form.html:5
+msgid "The form option is used when this integration gets added to a user or in a sequence to add specific details. For example: you want to create a new user in a third party application, but you want to be able to select to which group they will be added. You can do that with this option."
+msgstr "Formuläralternativet används när den här integrationen läggs till för en användare eller i en sekvens för att ange särskilda detaljer. Om du till exempel vill skapa en ny användare i en tredjepartstjänst och samtidigt välja vilken grupp personen ska läggas till i kan du göra det här."
+
+#: admin/integrations/templates/manifest_test/headers.html:10
+msgid "The default headers to send with each request. Can be overwritten through the other parts."
+msgstr "Standardhuvuden som skickas med varje begäran. Kan skrivas över i de andra delarna."
+
+#: admin/integrations/templates/manifest_test/initial_data_form.html:10
+msgid "Additional items that will be needed to run this integration. Think of api keys or a domain name for example."
+msgstr "Ytterligare uppgifter som krävs för att köra den här integrationen, till exempel API-nycklar eller ett domännamn."
+
+#: admin/integrations/templates/manifest_test/initial_data_form.html:12
+#: admin/settings/templates/settings_integrations.html:65
+#: admin/settings/templates/settings_integrations.html:117
+msgid "Update credentials"
+msgstr "Uppdatera autentiseringsuppgifter"
+
+#: admin/integrations/templates/manifest_test/initial_data_form.html:26
+#: admin/integrations/templates/manifest_test/user_info_form.html:22
+msgid "Create new field"
+msgstr "Skapa nytt fält"
+
+#: admin/integrations/templates/manifest_test/oauth.html:9
+#: admin/settings/templates/settings_integrations.html:60
+#: admin/settings/templates/settings_integrations.html:112
+msgid "OAuth"
+msgstr "OAuth"
+
+#: admin/integrations/templates/manifest_test/oauth.html:10
+msgid "If you need to use OAuth2 to get a token, then you will need to use this. See all settings here: <a href='https://docs.chiefonboarding.com/integrations/oauth.html' target='_blank'>Oauth documentation</a>"
+msgstr "Om du behöver använda OAuth2 för att hämta en token använder du det här. Se alla inställningar här: <a href='https://docs.chiefonboarding.com/integrations/oauth.html' target='_blank'>OAuth-dokumentation</a>"
+
+#: admin/integrations/templates/manifest_test/oauth.html:13
+msgid "Update OAuth"
+msgstr "Uppdatera OAuth"
+
+#: admin/integrations/templates/manifest_test/oauth.html:20
+msgid "Connect OAuth"
+msgstr "Anslut OAuth"
+
+#: admin/integrations/templates/manifest_test/revoke.html:5
+msgid "This will revoke a user when the integration is triggered in the offboarding sequence or by revoking the user by clicking on the button"
+msgstr "Detta återkallar en användares åtkomst när integrationen utlöses i offboarding-sekvensen eller när du återkallar användaren manuellt med knappen"
+
+#: admin/integrations/templates/manifest_test/test_execute.html:5
+#: admin/integrations/templates/manifest_test/test_sync.html:5
+msgid "Result"
+msgstr "Resultat"
+
+#: admin/integrations/templates/manifest_test/test_execute.html:12
+#: admin/integrations/templates/manifest_test/test_sync.html:18
+msgid "Requests"
+msgstr "Förfrågningar"
+
+#: admin/integrations/templates/manifest_test/test_execute.html:18
+#: admin/integrations/templates/manifest_test/test_sync.html:24
+msgid "Request"
+msgstr "Begäran"
+
+#: admin/integrations/templates/manifest_test/user_info_form.html:9
+msgid "Extra user info form"
+msgstr "Formulär för extra användarinformation"
+
+#: admin/integrations/templates/manifest_test/user_info_form.html:10
+msgid "When an integration needs extra user info (a notification will be added to add this info). Make sure to 'mock' these values in the right column, for testing purposes."
+msgstr "Används när en integration kräver extra användarinformation (en avisering visas om att fylla i uppgifterna). Ange testvärden för dessa fält i den högra kolumnen när du testar."
+
+#: admin/integrations/templates/tracker.html:9
+#: admin/people/templates/offboarding_detail.html:84
+msgid "Integration"
+msgstr "Integration"
+
+#: admin/integrations/templates/tracker.html:11
+msgid "Type"
+msgstr "Typ"
+
+#: admin/integrations/templates/tracker.html:15
+msgid "Ran at"
+msgstr "Kördes"
+
+#: admin/integrations/templates/tracker_list.html:13
+#: admin/people/templates/new_hire_admin_tasks.html:24
+msgid "Action"
+msgstr "Åtgärd"
+
+#: admin/integrations/templates/tracker_list.html:14
+msgid "Ran for user"
+msgstr "Kördes för användare"
+
+#: admin/integrations/templates/tracker_list.html:28
+#: admin/to_do/templates/templates.html:30
+msgid "No items available"
+msgstr "Inga objekt tillgängliga"
+
+#: admin/integrations/templates/tracker_step_details.html:2
+msgid "Status code"
+msgstr "Statuskod"
+
+#: admin/integrations/templates/tracker_step_details.html:3
+msgid "Method and URL"
+msgstr "Metod och URL"
+
+#: admin/integrations/templates/tracker_step_details.html:5
+msgid "Response"
+msgstr "Svar"
+
+#: admin/integrations/templates/tracker_step_details.html:9
+msgid "Post data"
+msgstr "POST-data"
+
+#: admin/integrations/templates/tracker_step_details.html:18
+msgid "Error"
+msgstr "Fel"
+
+#: admin/integrations/templates/tracker_step_details.html:22
+msgid "Found value"
+msgstr "Hittat värde"
+
+#: admin/integrations/templates/tracker_step_details.html:23
+msgid "Expected value: "
+msgstr "Förväntat värde: "
+
+#: admin/integrations/validators.py:11
+#, python-format
+msgid "%(value)s should only contain capitals, numbers and/or underscores"
+msgstr "%(value)s får endast innehålla versaler, siffror och understreck"
+
+#: admin/integrations/validators.py:21
+msgid "Not all values are within the range of 100 and 599"
+msgstr "Alla värden ligger inte inom intervallet 100 till 599"
+
+#: admin/integrations/validators.py:29
+msgid "Continue if must include `response_notation` as a key."
+msgstr "\"Continue if\" måste innehålla nyckeln `response_notation`."
+
+#: admin/integrations/validators.py:33
+msgid "Continue if must include `value` as a key."
+msgstr "\"Continue if\" måste innehålla nyckeln `value`."
+
+#: admin/integrations/validators.py:41
+msgid "Polling must include `interval` as a key."
+msgstr "\"Polling\" måste innehålla nyckeln `interval`."
+
+#: admin/integrations/validators.py:45
+msgid "Polling must include `amount` as a key."
+msgstr "\"Polling\" måste innehålla nyckeln `amount`."
+
+#: admin/integrations/views.py:40
+msgid "Integration has been created!"
+msgstr "Integrationen har skapats!"
+
+#: admin/integrations/views.py:45
+msgid "Add new integration"
+msgstr "Lägg till ny integration"
+
+#: admin/integrations/views.py:46 admin/integrations/views.py:65
+#: admin/integrations/views.py:92 admin/integrations/views.py:106
+#: admin/settings/views.py:70 admin/settings/views.py:86
+#: admin/settings/views.py:97 admin/settings/views.py:136
+#: admin/settings/views.py:150 admin/settings/views.py:192
+#: admin/settings/views.py:276 admin/settings/views.py:285
+#: admin/settings/views.py:297 admin/settings/views.py:307
+#: admin/settings/views.py:318 admin/settings/views.py:328
+#: admin/settings/views.py:366 admin/settings/views.py:404
+msgid "settings"
+msgstr "Inställningar"
+
+#: admin/integrations/views.py:59
+msgid "Integration has been updated!"
+msgstr "Integrationen har uppdaterats!"
+
+#: admin/integrations/views.py:64
+msgid "Update existing integration"
+msgstr "Uppdatera befintlig integration"
+
+#: admin/integrations/views.py:91
+msgid "Delete integration"
+msgstr "Ta bort integration"
+
+#: admin/integrations/views.py:100
+msgid "Your config values have been updated!"
+msgstr "Dina konfigurationsvärden har uppdaterats!"
+
+#: admin/integrations/views.py:105
+msgid "Integration settings"
+msgstr "Integrationsinställningar"
+
+#: admin/integrations/views.py:114
+msgid "Secret value has been removed"
+msgstr "Det hemliga värdet har tagits bort"
+
+#: admin/integrations/views.py:197
+msgid "Could not optain slack authentication code."
+msgstr "Kunde inte hämta autentiseringskod från Slack."
+
+#: admin/integrations/views.py:218
+msgid "Slack has successfully been connected. You have a new bot in your workspace."
+msgstr "Slack har anslutits. Du har nu en ny bot i din arbetsyta."
+
+#: admin/integrations/views.py:223
+msgid "Could not get tokens from Slack"
+msgstr "Kunde inte hämta tokens från Slack"
+
+#: admin/integrations/views.py:245
+msgid "All integration runs"
+msgstr "Alla integrationskörningar"
+
+#: admin/integrations/views.py:262
+#, python-format
+msgid "%(integration)s for %(user)s"
+msgstr "%(integration)s för %(user)s"
+
+#: admin/integrations/views.py:280
+msgid "This integration has no store_data declared on its exists block."
+msgstr "Den här integrationen saknar store_data i sitt exists-block."
+
+#: admin/integrations/views.py:291
+#, python-format
+msgid "Backfill started for %(name)s. Users' extra fields will populate as the lookup runs in the background."
+msgstr "Datapåfyllning har startats för %(name)s. Användarnas extrafält fylls i efter hand medan uppslagningen körs i bakgrunden."
+
+#: admin/integrations/views.py:376
+msgid "Integration access report"
+msgstr "Åtkomstrapport för integrationer"
+
+#: admin/integrations/views.py:377
+msgid "reports"
+msgstr "Rapporter"
+
+#: admin/integrations/views.py:426
+msgid "Refreshing access data in the background. The report will update as each integration finishes its lookups."
+msgstr "Uppdaterar åtkomstdata i bakgrunden. Rapporten uppdateras allteftersom varje integration blir klar med sina uppslagningar."
+
+#: admin/introductions/models.py:13
+msgid "Person to introduce"
+msgstr "Person att presentera"
+
+#: admin/introductions/templates/intro_update.html:10
+#: admin/resources/templates/resource_update.html:11
+#: admin/sequences/templates/sequence.html:10
+#: admin/templates/templates/template_update.html:10
+msgid "Duplicate"
+msgstr "Duplicera"
+
+#: admin/introductions/templates/intro_update.html:35
+msgid "Preview"
+msgstr "Förhandsgranska"
+
+#: admin/introductions/views.py:23
+msgid "Introduction items"
+msgstr "Presentationer"
+
+#: admin/introductions/views.py:33 admin/introductions/views.py:57
+msgid "Introduction item has been updated"
+msgstr "Presentationen har uppdaterats"
+
+#: admin/introductions/views.py:37
+msgid "Create introduction item"
+msgstr "Skapa presentation"
+
+#: admin/introductions/views.py:61
+msgid "Update introduction item"
+msgstr "Uppdatera presentation"
+
+#: admin/introductions/views.py:69
+msgid "Introduction item has been removed"
+msgstr "Presentationen har tagits bort"
+
+#: admin/people/access_views.py:25 admin/people/new_hire_views.py:299
+#: admin/people/new_hire_views.py:345 admin/people/new_hire_views.py:378
+#: admin/people/new_hire_views.py:409 admin/people/new_hire_views.py:434
+#: admin/people/new_hire_views.py:446 admin/people/new_hire_views.py:464
+#: admin/people/new_hire_views.py:487 admin/people/new_hire_views.py:605
+#: admin/people/new_hire_views.py:619 admin/people/new_hire_views.py:636
+#: admin/people/templates/not_triggered_conditions.html:16
+#: admin/sequences/templates/_condition_body.html:8
+msgid "new hire"
+msgstr "Nyanställd"
+
+#: admin/people/access_views.py:38 admin/people/views.py:96
+#: admin/people/views.py:113 admin/people/views.py:125
+#: admin/people/views.py:157 admin/people/views.py:333
+msgid "Employee"
+msgstr "Medarbetare"
+
+#: admin/people/access_views.py:48
+msgid "User has been removed"
+msgstr "Användaren har tagits bort"
+
+#: admin/people/access_views.py:132
+msgid "Account has been created"
+msgstr "Kontot har skapats"
+
+#: admin/people/access_views.py:134
+msgid "Account could not be created"
+msgstr "Kontot kunde inte skapas"
+
+#: admin/people/forms.py:27 users/templates/admin_base.html:126
+msgid "Sequences"
+msgstr "Sekvenser"
+
+#: admin/people/forms.py:38 admin/people/forms.py:153
+#: admin/people/templates/new_hires.html:12 users/models.py:196
+msgid "Start date"
+msgstr "Startdatum"
+
+#: admin/people/forms.py:118 slack_bot/views.py:388
+msgid "Create new hire"
+msgstr "Skapa nyanställd"
+
+#: admin/people/forms.py:364 admin/people/forms.py:375
+msgid "Select sequences you want to add "
+msgstr "Välj sekvenser du vill lägga till "
+
+#: admin/people/forms.py:388
+msgid "You cannot set an offboarding date in the past."
+msgstr "Du kan inte ange ett offboarding-datum bakåt i tiden."
+
+#: admin/people/forms.py:395
+msgid "This task has just been reopened! "
+msgstr "Den här uppgiften har precis öppnats igen! "
+
+#: admin/people/forms.py:398
+msgid "Message that you want to leave for your new hire:"
+msgstr "Meddelande som du vill lämna till den nyanställda:"
+
+#: admin/people/forms.py:406 admin/people/forms.py:415
+msgid "Send via email"
+msgstr "Skicka via e-post"
+
+#: admin/people/forms.py:406
+msgid "Send via text"
+msgstr "Skicka via sms"
+
+#: admin/people/forms.py:427
+msgid "Send type"
+msgstr "Utskicksmetod"
+
+#: admin/people/new_hire_views.py:61 users/templates/admin_base.html:76
+msgid "New hires"
+msgstr "Nyanställda"
+
+#: admin/people/new_hire_views.py:62 admin/people/new_hire_views.py:77
+#: admin/people/views.py:60 admin/people/views.py:78
+msgid "people"
+msgstr "Personer"
+
+#: admin/people/new_hire_views.py:71
+msgid "New hire has been created"
+msgstr "Den nyanställda har skapats"
+
+#: admin/people/new_hire_views.py:76
+msgid "Add new hire"
+msgstr "Lägg till nyanställd"
+
+#: admin/people/new_hire_views.py:194
+msgid "Sequence(s) have been added to this new hire"
+msgstr "Sekvens(er) har lagts till för den här nyanställda"
+
+#: admin/people/new_hire_views.py:251
+msgid "Sequence items were removed from this new hire"
+msgstr "Sekvensobjekten togs bort från den här nyanställda"
+
+#: admin/people/new_hire_views.py:287
+msgid "Sent email to new hire"
+msgstr "E-post har skickats till den nyanställda"
+
+#: admin/people/new_hire_views.py:336
+msgid "New hire has been updated"
+msgstr "Den nyanställda har uppdaterats"
+
+#: admin/people/new_hire_views.py:356
+msgid "New hire is now a normal account."
+msgstr "Den nyanställda har nu ett vanligt konto."
+
+#: admin/people/new_hire_views.py:368
+msgid "Extra info has been added!"
+msgstr "Extra information har lagts till!"
+
+#: admin/people/new_hire_views.py:393
+msgid "Note has been added"
+msgstr "Anteckningen har lagts till"
+
+#: admin/people/new_hire_views.py:522
+msgid "Don't forget this item!"
+msgstr "Glöm inte den här uppgiften!"
+
+#: admin/people/new_hire_views.py:530
+msgid "Reminder has been sent!"
+msgstr "Påminnelse har skickats!"
+
+#: admin/people/new_hire_views.py:589
+msgid "Item has been reopened"
+msgstr "Uppgiften har öppnats igen"
+
+#: admin/people/new_hire_views.py:633
+#, python-format
+msgid "Add/Remove templates for %(name)s"
+msgstr "Lägg till/ta bort mallar för %(name)s"
+
+#: admin/people/new_hire_views.py:681
+msgid "New hire has been removed"
+msgstr "Den nyanställda har tagits bort"
+
+#: admin/people/new_hire_views.py:689
+msgid "The admin task was successfully completed"
+msgstr "Administratörsuppgiften har slutförts"
+
+#: admin/people/templates/_import_user_table.html:8 users/models.py:122
+msgid "First name"
+msgstr "Förnamn"
+
+#: admin/people/templates/_import_user_table.html:9 users/models.py:123
+msgid "Last name"
+msgstr "Efternamn"
+
+#: admin/people/templates/_import_user_table.html:37
+msgid "Are you sure? This cannot be reversed. You will have to create the user manually if you would want to add them later"
+msgstr "Är du säker? Detta går inte att ångra. Du måste skapa användaren manuellt om du vill lägga till personen senare."
+
+#: admin/people/templates/_import_user_table.html:38
+msgid "Don't show this user again"
+msgstr "Visa inte den här användaren igen"
+
+#: admin/people/templates/_import_user_table.html:55
+msgid "Create users"
+msgstr "Skapa användare"
+
+#: admin/people/templates/_import_user_table.html:57
+msgid "Managers and administrators will receive an email with login credentials"
+msgstr "Chefer och administratörer får ett e-postmeddelande med inloggningsuppgifter"
+
+#: admin/people/templates/_new_hire_form_answers.html:28
+msgid "Download user uploaded file"
+msgstr "Ladda ner fil som användaren laddat upp"
+
+#: admin/people/templates/_new_hire_menu.html:21
+msgid "Overview"
+msgstr "Översikt"
+
+#: admin/people/templates/_new_hire_menu.html:35
+#: admin/people/templates/new_hire_profile.html:12
+#: admin/people/templates/offboarding_detail.html:6
+msgid "Profile"
+msgstr "Profil"
+
+#: admin/people/templates/_new_hire_menu.html:45
+#: admin/people/templates/colleague_update.html:12
+msgid "Access"
+msgstr "Åtkomst"
+
+#: admin/people/templates/_new_hire_menu.html:81
+#: admin/people/templates/new_hires.html:14
+msgid "Progress"
+msgstr "Framsteg"
+
+#: admin/people/templates/_new_hire_menu.html:99
+msgid "Forms"
+msgstr "Formulär"
+
+#: admin/people/templates/_new_hire_menu.html:115
+#: admin/people/templates/new_hire_notes.html:26
+msgid "Notes"
+msgstr "Anteckningar"
+
+#: admin/people/templates/_new_hire_menu.html:133
+#: admin/sequences/templates/_sequence_templates_list.html:28
+msgid "Admin Tasks"
+msgstr "Administratörsuppgifter"
+
+#: admin/people/templates/_new_hire_menu.html:149
+msgid "Welcome Messages"
+msgstr "Välkomstmeddelanden"
+
+#: admin/people/templates/_new_hire_settings_menu.html:3
+msgid "You have assigned items to this user that require a manager and a buddy. Please assign one."
+msgstr "Du har tilldelat objekt till den här användaren som kräver både chef och fadder. Tilldela dessa."
+
+#: admin/people/templates/_new_hire_settings_menu.html:3
+msgid "You have assigned items to this user that require a buddy. Please assign one."
+msgstr "Du har tilldelat objekt till den här användaren som kräver en fadder. Tilldela en fadder."
+
+#: admin/people/templates/_new_hire_settings_menu.html:3
+msgid "You have assigned items to this user that require a manager. Please assign one."
+msgstr "Du har tilldelat objekt till den här användaren som kräver en chef. Tilldela en chef."
+
+#: admin/people/templates/_new_hire_settings_menu.html:9
+#: users/templates/admin_base.html:177
+msgid "Settings"
+msgstr "Inställningar"
+
+#: admin/people/templates/_new_hire_settings_menu.html:13
+msgid "Send Preboarding email"
+msgstr "Skicka e-post för preboarding"
+
+#: admin/people/templates/_new_hire_settings_menu.html:17
+msgid "Send login email (day 1 and onwards)"
+msgstr "Skicka e-post med inloggning (dag 1 och framåt)"
+
+#: admin/people/templates/_new_hire_settings_menu.html:19
+msgid "Add Sequence"
+msgstr "Lägg till sekvens"
+
+#: admin/people/templates/_new_hire_settings_menu.html:23
+msgid "Are you sure you want to migrate this new hire to a normal account?"
+msgstr "Vill du konvertera den här nyanställda till ett vanligt konto?"
+
+#: admin/people/templates/_new_hire_settings_menu.html:23
+#: admin/people/templates/user_delete.html:61
+msgid "Migrate account to normal account"
+msgstr "Konvertera till vanligt konto"
+
+#: admin/people/templates/_new_hire_settings_menu.html:25
+msgid "Delete user"
+msgstr "Ta bort användare"
+
+#: admin/people/templates/_toggle_button_hardware.html:5
+#: admin/people/templates/_toggle_button_new_hire_template.html:5
+#: admin/people/templates/_toggle_button_resources.html:5
+msgid "Added"
+msgstr "Tillagd"
+
+#: admin/people/templates/_toggle_colleague_access.html:20
+#: admin/people/templates/_user_access_card.html:56 admin/people/views.py:252
+#: admin/people/views.py:310
+msgid "Give access"
+msgstr "Ge åtkomst"
+
+#: admin/people/templates/_toggle_colleague_access.html:22
+#: admin/people/views.py:307
+msgid "Revoke access"
+msgstr "Återkalla åtkomst"
+
+#: admin/people/templates/_trigger_sequence_items.html:4
+msgid "Done!"
+msgstr "Klart!"
+
+#: admin/people/templates/_trigger_sequence_items.html:6
+msgid "Trigger all these items now"
+msgstr "Utlös alla dessa objekt nu"
+
+#: admin/people/templates/_user_access_card.html:36
+msgid "Checking status"
+msgstr "Kontrollerar status"
+
+#: admin/people/templates/_user_access_card.html:41
+msgid "Request failed with error: "
+msgstr "Begäran misslyckades med felet: "
+
+#: admin/people/templates/_user_access_card.html:44
+msgid "Error when trying to reach service"
+msgstr "Fel vid försök att nå tjänsten"
+
+#: admin/people/templates/_user_access_card.html:47
+msgid "Activated"
+msgstr "Aktiverad"
+
+#: admin/people/templates/_user_access_card.html:52
+msgid "Set manually activated"
+msgstr "Markera som manuellt aktiverad"
+
+#: admin/people/templates/add_hardware.html:8
+msgid "Changing hardware here will not send any messages to colleagues to send out or collect hardware. Use the sequences for that instead!"
+msgstr "Om du ändrar hårdvara här skickas inga meddelanden till kollegor om att skicka ut eller samla in hårdvara. Använd sekvenserna för det i stället!"
+
+#: admin/people/templates/add_hardware.html:18
+#: admin/people/templates/add_resources.html:13
+#: admin/people/templates/new_hire_add_task.html:14
+#: admin/templates/forms.py:115 admin/to_do/templates/templates.html:13
+#: organization/models.py:238
+msgid "Tags"
+msgstr "Taggar"
+
+#: admin/people/templates/add_offboarding_sequence.html:12
+msgid "Schedule termination of employee"
+msgstr "Schemalägg avslut av anställning"
+
+#: admin/people/templates/colleague_access.html:17
+#: admin/people/templates/new_hire_access.html:22
+msgid "You have not enabled any integrations for account provisioning."
+msgstr "Du har inte aktiverat några integrationer för kontohantering."
+
+#: admin/people/templates/colleague_create.html:10
+#: admin/people/templates/colleague_update.html:21
+msgid "Colleague"
+msgstr "Kollega"
+
+#: admin/people/templates/colleague_import.html:12
+msgid "Getting users..."
+msgstr "Hämtar användare..."
+
+#: admin/people/templates/colleague_update.html:7
+msgid "Terminate"
+msgstr "Avsluta anställning"
+
+#: admin/people/templates/colleague_update.html:9
+msgid "See offboarding track"
+msgstr "Visa offboarding-förlopp"
+
+#: admin/people/templates/colleague_update.html:31
+msgid "Resources available"
+msgstr "Tillgängliga resurser"
+
+#: admin/people/templates/colleague_update.html:46
+msgid "No resources are available to this user yet"
+msgstr "Inga resurser är tillgängliga för den här användaren ännu"
+
+#: admin/people/templates/colleague_update.html:54
+#: admin/people/templates/colleague_update.html:83
+#: admin/people/templates/new_hire_tasks.html:19
+#: admin/people/templates/new_hire_tasks.html:49
+#: admin/people/templates/new_hire_tasks.html:79
+#: admin/people/templates/new_hire_tasks.html:109
+#: admin/people/templates/new_hire_tasks.html:139
+#: admin/settings/templates/settings_admins.html:22
+msgid "Change"
+msgstr "Ändra"
+
+#: admin/people/templates/colleague_update.html:60
+#: admin/people/templates/new_hire_detail.html:161
+#: admin/sequences/templates/_sequence_templates_list.html:43
+#: users/templates/admin_base.html:115
+msgid "Hardware"
+msgstr "Hårdvara"
+
+#: admin/people/templates/colleague_update.html:75
+msgid "No hardware assigned to this user yet"
+msgstr "Ingen hårdvara har tilldelats den här användaren ännu"
+
+#: admin/people/templates/colleagues.html:14
+msgid "Sync with Slack"
+msgstr "Synkronisera med Slack"
+
+#: admin/people/templates/colleagues.html:21
+#, python-format
+msgid "Import users with %(service)s"
+msgstr "Importera användare med %(service)s"
+
+#: admin/people/templates/colleagues.html:35
+#: admin/people/templates/new_hires.html:13
+#: admin/people/templates/offboarding.html:12 users/models.py:130
+msgid "Position"
+msgstr "Befattning"
+
+#: admin/people/templates/give_user_access.html:14
+msgid "No additional data needed, please click on 'create user' to continue."
+msgstr "Ingen ytterligare data behövs. Klicka på 'Skapa användare' för att fortsätta."
+
+#: admin/people/templates/give_user_access.html:19
+msgid "Create user"
+msgstr "Skapa användare"
+
+#: admin/people/templates/new_hire_add_sequence.html:12
+msgid "Add to new hire"
+msgstr "Lägg till för nyanställd"
+
+#: admin/people/templates/new_hire_admin_tasks.html:14
+msgid "Open admin tasks"
+msgstr "Öppna administratörsuppgifter"
+
+#: admin/people/templates/new_hire_admin_tasks.html:43
+msgid "Mark as complete"
+msgstr "Markera som slutförd"
+
+#: admin/people/templates/new_hire_admin_tasks.html:69
+msgid "Completed admin tasks"
+msgstr "Slutförda administratörsuppgifter"
+
+#: admin/people/templates/new_hire_admin_tasks.html:95
+msgid "There are no closed items"
+msgstr "Det finns inga avslutade uppgifter"
+
+#: admin/people/templates/new_hire_course_answers.html:13
+msgid "Answers"
+msgstr "Svar"
+
+#: admin/people/templates/new_hire_course_answers.html:32
+msgid "Answer given by new hire: "
+msgstr "Svar från nyanställd: "
+
+#: admin/people/templates/new_hire_course_answers.html:42
+msgid "No answers were given in yet."
+msgstr "Inga svar har lämnats ännu."
+
+#: admin/people/templates/new_hire_detail.html:14
+#: admin/people/templates/offboarding_detail.html:15
+msgid "Some integrations require extra information. Make sure to complete those!"
+msgstr "Vissa integrationer kräver extra information. Se till att fylla i den!"
+
+#: admin/people/templates/new_hire_detail.html:17
+#: admin/people/templates/offboarding_detail.html:18
+msgid "Complete info"
+msgstr "Fyll i uppgifter"
+
+#: admin/people/templates/new_hire_detail.html:27
+msgid "What's up next..."
+msgstr "Nästa steg..."
+
+#: admin/people/templates/new_hire_detail.html:40
+msgid "Before first day"
+msgstr "Före första dagen"
+
+#: admin/people/templates/new_hire_detail.html:72
+#, python-format
+msgid "%(start_day)s - New hire's first day!"
+msgstr "%(start_day)s - Den nyanställdas första dag!"
+
+#: admin/people/templates/new_hire_detail.html:86
+#: admin/people/templates/offboarding_detail.html:42
+msgid "at"
+msgstr "kl."
+
+#: admin/people/templates/new_hire_detail.html:89
+#: admin/people/templates/offboarding_detail.html:46
+#: admin/sequences/templates/_sequence_condition.html:27
+msgid "When these admin tasks are completed:"
+msgstr "När dessa administratörsuppgifter är slutförda:"
+
+#: admin/people/templates/new_hire_detail.html:98
+#: admin/people/templates/offboarding_detail.html:57
+#: admin/sequences/templates/_sequence_condition.html:20
+msgid "When these tasks are completed:"
+msgstr "När dessa uppgifter är slutförda:"
+
+#: admin/people/templates/new_hire_detail.html:106
+#: admin/people/templates/offboarding_detail.html:54
+#: admin/sequences/templates/_sequence_condition.html:42
+msgid "When all access has been revoked"
+msgstr "När all åtkomst har återkallats"
+
+#: admin/people/templates/new_hire_detail.html:126
+msgid "Latest activity..."
+msgstr "Senaste aktivitet..."
+
+#: admin/people/templates/new_hire_detail.html:139
+#: admin/people/templates/offboarding_detail.html:119
+msgid "By"
+msgstr "Av"
+
+#: admin/people/templates/new_hire_detail.html:151
+msgid "No items yet"
+msgstr "Inga objekt ännu"
+
+#: admin/people/templates/new_hire_forms.html:14
+msgid "Preboarding forms"
+msgstr "Preboarding-formulär"
+
+#: admin/people/templates/new_hire_forms.html:28
+msgid "To do forms"
+msgstr "Formulär för att göra-uppgifter"
+
+#: admin/people/templates/new_hire_forms.html:42
+msgid "This new hire has not filled in any forms yet"
+msgstr "Den här nyanställda har inte fyllt i några formulär ännu"
+
+#: admin/people/templates/new_hire_notes.html:12
+msgid "Add note"
+msgstr "Lägg till anteckning"
+
+#: admin/people/templates/new_hire_notes.html:45
+msgid "There are no notes yet"
+msgstr "Det finns inga anteckningar ännu"
+
+#: admin/people/templates/new_hire_progress.html:15 admin/to_do/views.py:21
+#: new_hire/templates/new_hire_base.html:129 slack_bot/slack_misc.py:50
+msgid "To do items"
+msgstr "Att göra-uppgifter"
+
+#: admin/people/templates/new_hire_progress.html:32
+#: admin/people/templates/new_hire_progress.html:90
+msgid "Reopen"
+msgstr "Öppna igen"
+
+#: admin/people/templates/new_hire_progress.html:38
+#: admin/people/templates/new_hire_progress.html:96
+msgid "Remind"
+msgstr "Påminn"
+
+#: admin/people/templates/new_hire_progress.html:56
+msgid "Courses"
+msgstr "Kurser"
+
+#: admin/people/templates/new_hire_progress.html:79
+msgid "New hire has completed the course!"
+msgstr "Den nyanställda har slutfört kursen!"
+
+#: admin/people/templates/new_hire_progress.html:81
+#, python-format
+msgid " At step %(step)s of %(amount_chapters)s "
+msgstr " På steg %(step)s av %(amount_chapters)s "
+
+#: admin/people/templates/new_hire_progress.html:113
+msgid "There are no todo items or resources assigned to this user"
+msgstr "Det finns inga att göra-uppgifter eller resurser tilldelade den här användaren"
+
+#: admin/people/templates/new_hire_reopen_task.html:12
+msgid "Reopen this task for new hire"
+msgstr "Öppna den här uppgiften igen för den nyanställda"
+
+#: admin/people/templates/new_hire_tasks.html:15
+#: users/templates/admin_base.html:109
+msgid "Preboarding"
+msgstr "Preboarding"
+
+#: admin/people/templates/new_hire_tasks.html:34
+msgid "There are no preboarding items yet"
+msgstr "Det finns inga preboarding-objekt ännu"
+
+#: admin/people/templates/new_hire_tasks.html:45
+#: users/templates/admin_base.html:97
+msgid "To do"
+msgstr "Att göra"
+
+#: admin/people/templates/new_hire_tasks.html:64
+msgid "There are no to do items yet"
+msgstr "Det finns inga att göra-uppgifter ännu"
+
+#: admin/people/templates/new_hire_tasks.html:75 admin/sequences/emails.py:62
+#: admin/sequences/templates/_sequence_templates_list.html:9
+#: new_hire/templates/new_hire_base.html:144
+#: new_hire/templates/new_hire_resources.html:12 slack_bot/slack_misc.py:58
+#: users/templates/admin_base.html:100
+msgid "Resources"
+msgstr "Resurser"
+
+#: admin/people/templates/new_hire_tasks.html:94
+msgid "There are no resource items yet"
+msgstr "Det finns inga resurser ännu"
+
+#: admin/people/templates/new_hire_tasks.html:105
+#: admin/sequences/templates/_sequence_templates_list.html:13
+#: users/templates/admin_base.html:103
+msgid "Introductions"
+msgstr "Presentationer"
+
+#: admin/people/templates/new_hire_tasks.html:124
+msgid "There are no introduction items yet"
+msgstr "Det finns inga presentationer ännu"
+
+#: admin/people/templates/new_hire_tasks.html:135
+#: admin/sequences/templates/_sequence_templates_list.html:17
+#: users/templates/admin_base.html:106
+msgid "Appointments"
+msgstr "Möten"
+
+#: admin/people/templates/new_hire_tasks.html:154
+msgid "There are no appointment items yet"
+msgstr "Det finns inga möten ännu"
+
+#: admin/people/templates/new_hire_welcome_messages.html:13
+msgid "Welcome messages from colleagues"
+msgstr "Välkomstmeddelanden från kollegor"
+
+#: admin/people/templates/new_hire_welcome_messages.html:32
+msgid "No one has created any messages yet. This needs to be done through Slack."
+msgstr "Ingen har skrivit några meddelanden ännu. Detta görs via Slack."
+
+#: admin/people/templates/new_hires.html:45
+msgid "There are no new hires right now"
+msgstr "Det finns inga nyanställda just nu"
+
+#: admin/people/templates/not_triggered_conditions.html:9
+msgid "Items that will never be triggered"
+msgstr "Objekt som aldrig kommer att utlösas"
+
+#: admin/people/templates/not_triggered_conditions.html:51
+#: admin/sequences/templates/_condition_body.html:43
+msgid "admins"
+msgstr "Administratörer"
+
+#: admin/people/templates/not_triggered_conditions.html:69
+msgid "Condition"
+msgstr "Villkor"
+
+#: admin/people/templates/not_triggered_conditions.html:75
+msgid "Go to new hire"
+msgstr "Gå till nyanställd"
+
+#: admin/people/templates/not_triggered_conditions.html:77
+msgid "Go to employee"
+msgstr "Gå till medarbetare"
+
+#: admin/people/templates/offboarding.html:13
+msgid "Last day"
+msgstr "Sista arbetsdag"
+
+#: admin/people/templates/offboarding.html:38
+msgid "No employees are about to leave the company"
+msgstr "Inga medarbetare är på väg att sluta på företaget"
+
+#: admin/people/templates/offboarding_detail.html:27
+#, python-format
+msgid "Employee's last day: %(last_day)s"
+msgstr "Medarbetarens sista arbetsdag: %(last_day)s"
+
+#: admin/people/templates/offboarding_detail.html:40
+#, python-format
+msgid "On their last day at %(time)s"
+msgstr "På sista arbetsdagen kl. %(time)s"
+
+#: admin/people/templates/offboarding_detail.html:74
+msgid "No conditional sequence steps."
+msgstr "Inga villkorliga sekvenssteg."
+
+#: admin/people/templates/offboarding_detail.html:79
+msgid "Access revocation history"
+msgstr "Historik för återkallad åtkomst"
+
+#: admin/people/templates/offboarding_detail.html:85
+msgid "Recorded requests"
+msgstr "Registrerade förfrågningar"
+
+#: admin/people/templates/offboarding_detail.html:93
+msgid "Unknown integration"
+msgstr "Okänd integration"
+
+#: admin/people/templates/offboarding_detail.html:96
+msgid "No requests recorded"
+msgstr "Inga förfrågningar registrerade"
+
+#: admin/people/templates/offboarding_detail.html:98
+msgid "Succeeded"
+msgstr "Lyckades"
+
+#: admin/people/templates/offboarding_detail.html:100
+msgid "Failed"
+msgstr "Misslyckades"
+
+#: admin/people/templates/offboarding_detail.html:104
+msgid "Check steps"
+msgstr "Granska steg"
+
+#: admin/people/templates/offboarding_detail.html:112
+msgid "Activity history"
+msgstr "Aktivitetshistorik"
+
+#: admin/people/templates/offboarding_detail.html:113
+msgid "Recorded activity for this colleague, including onboarding and offboarding."
+msgstr "Registrerad aktivitet för den här kollegan, inklusive onboarding och offboarding."
+
+#: admin/people/templates/offboarding_detail.html:122
+msgid "No activity recorded for this colleague."
+msgstr "Ingen aktivitet har registrerats för den här kollegan."
+
+#: admin/people/templates/trigger_preboarding_notification.html:11
+msgid "This will send an email or text message to your new hire providing them the link to use see their pre-boarding page. You can send a text message (if mobile number is provided) or an email. Make sure that you are sending the email to an email address that is accessible to them right now!"
+msgstr "Detta skickar ett e-postmeddelande eller sms till den nyanställda med en länk till personens preboarding-sida. Du kan skicka ett sms (om ett mobilnummer finns angivet) eller e-post. Kontrollera att du skickar e-postmeddelandet till en e-postadress som personen har tillgång till redan nu!"
+
+#: admin/people/templates/trigger_preboarding_notification.html:13
+msgid "Send preboarding notification"
+msgstr "Skicka avisering för preboarding"
+
+#: admin/people/templates/user_delete.html:9
+#, python-format
+msgid "Are you sure you want to delete %(full_name)s?"
+msgstr "Vill du ta bort %(full_name)s?"
+
+#: admin/people/templates/user_delete.html:13
+msgid "Are you sure you want to delete this user? You have two options here:"
+msgstr "Vill du ta bort den här användaren? Du har två alternativ:"
+
+#: admin/people/templates/user_delete.html:15
+msgid "Move them to a normal account, so they keep having access to things like the colleagues page and resources."
+msgstr "Flytta personen till ett vanligt konto, så att personen behåller åtkomst till exempelvis kollegasidan och resurser."
+
+#: admin/people/templates/user_delete.html:16
+msgid "Completely remove them. Access to ChiefOnboarding will be revoke entirely. Third party accounts remain."
+msgstr "Ta bort personen helt. Åtkomsten till ChiefOnboarding återkallas helt. Konton i tredjepartstjänster påverkas inte."
+
+#: admin/people/templates/user_delete.html:19
+msgid "Are you sure you want to delete this user?"
+msgstr "Vill du ta bort den här användaren?"
+
+#: admin/people/templates/user_delete.html:22
+msgid "If you want to remove this user then you will have to revoke these items manually (no revoke option specified through manifest)"
+msgstr "Om du vill ta bort den här användaren måste du återkalla dessa konton manuellt (inget alternativ för återkallning finns angivet i manifestet)."
+
+#: admin/people/templates/user_delete.html:30
+msgid "Connected user accounts. Click on 'revoke all access' to revoke them all."
+msgstr "Anslutna användarkonton. Klicka på 'Återkalla all åtkomst' för att återkalla alla."
+
+#: admin/people/templates/user_delete.html:56
+msgid "Delete account"
+msgstr "Ta bort konto"
+
+#: admin/people/views.py:59 new_hire/templates/new_hire_base.html:160
+#: new_hire/templates/new_hire_colleagues.html:20
+#: users/templates/admin_base.html:79
+msgid "Colleagues"
+msgstr "Kollegor"
+
+#: admin/people/views.py:77
+msgid "Employees who are about to leave the company"
+msgstr "Medarbetare som är på väg att sluta på företaget"
+
+#: admin/people/views.py:86
+msgid "Colleague has been added"
+msgstr "Kollegan har lagts till"
+
+#: admin/people/views.py:95
+msgid "Create new colleague"
+msgstr "Skapa ny kollega"
+
+#: admin/people/views.py:104
+msgid "Employee has been updated"
+msgstr "Medarbetaren har uppdaterats"
+
+#: admin/people/views.py:124
+#, python-format
+msgid "Add new hardware for %(name)s"
+msgstr "Lägg till ny hårdvara för %(name)s"
+
+#: admin/people/views.py:154
+#, python-format
+msgid "Add new resource for %(name)s"
+msgstr "Lägg till ny resurs för %(name)s"
+
+#: admin/people/views.py:258
+msgid "Could not find user"
+msgstr "Kunde inte hitta användaren"
+
+#: admin/people/views.py:275 admin/settings/views.py:237
+msgid "resources"
+msgstr "Resurser"
+
+#: admin/people/views.py:288
+msgid "Revoke Slack access"
+msgstr "Återkalla åtkomst till Slack"
+
+#: admin/people/views.py:387 users/templates/admin_base.html:82
+#: users/templates/admin_base.html:134
+msgid "Offboarding"
+msgstr "Offboarding"
+
+#: admin/people/views.py:448
+msgid "Import new users from a third party"
+msgstr "Importera nya användare från en tredjepartstjänst"
+
+#: admin/people/views.py:449
+msgid "Import people"
+msgstr "Importera personer"
+
+#: admin/people/views.py:516
+msgid "Users got imported succesfully. Admins and managers will receive an email shortly."
+msgstr "Användarna har importerats. Administratörer och chefer får ett e-postmeddelande inom kort."
+
+#: admin/preboarding/views.py:21
+#: admin/sequences/templates/_sequence_templates_list.html:24
+msgid "Preboarding items"
+msgstr "Preboarding-objekt"
+
+#: admin/preboarding/views.py:31 admin/preboarding/views.py:45
+msgid "Preboarding item has been updated"
+msgstr "Preboarding-objektet har uppdaterats"
+
+#: admin/preboarding/views.py:35
+msgid "Create preboarding item"
+msgstr "Skapa preboarding-objekt"
+
+#: admin/preboarding/views.py:49
+msgid "Update preboarding item"
+msgstr "Uppdatera preboarding-objekt"
+
+#: admin/preboarding/views.py:57 admin/sequences/views.py:428
+msgid "Sequence item has been removed"
+msgstr "Sekvensobjektet har tagits bort"
+
+#: admin/resources/forms.py:24 admin/resources/models.py:57
+msgid "Category"
+msgstr "Kategori"
+
+#: admin/resources/forms.py:103
+msgid "Do not use only numbers as a category. Always add some text."
+msgstr "Använd inte enbart siffror som kategori. Lägg alltid till lite text."
+
+#: admin/resources/forms.py:139
+msgid "When enabled, new hires will have to walk through this"
+msgstr "När detta är aktiverat måste nyanställda gå igenom den"
+
+#: admin/resources/forms.py:141
+msgid "If disabled, it will turn into a normal resource after completing"
+msgstr "Om detta är inaktiverat omvandlas den till en vanlig resurs efter slutförandet"
+
+#: admin/resources/models.py:61
+msgid "Is a course item"
+msgstr "Är en kurs"
+
+#: admin/resources/models.py:63
+msgid "Workday that this item is due"
+msgstr "Arbetsdag då detta ska vara slutfört"
+
+#: admin/resources/models.py:66
+msgid "Remove item when new hire walked through"
+msgstr "Ta bort objektet när den nyanställda har gått igenom det"
+
+#: admin/resources/models.py:82 admin/sequences/models.py:74
+#: organization/models.py:273
+#, python-format
+msgid "%(name)s (duplicate)"
+msgstr "%(name)s (kopia)"
+
+#: admin/resources/models.py:146
+msgid "Page"
+msgstr "Sida"
+
+#: admin/resources/models.py:147
+msgid "Folder"
+msgstr "Mapp"
+
+#: admin/resources/models.py:148
+msgid "Questions"
+msgstr "Frågor"
+
+#: admin/resources/templates/_chapter_options.html:29
+msgid "Add page"
+msgstr "Lägg till sida"
+
+#: admin/resources/templates/_chapter_options.html:30
+msgid "Add folder"
+msgstr "Lägg till mapp"
+
+#: admin/resources/templates/_chapter_options.html:31
+msgid "Add questions"
+msgstr "Lägg till frågor"
+
+#: admin/resources/templates/_chapter_options.html:33
+msgid "Move up"
+msgstr "Flytta upp"
+
+#: admin/resources/templates/_chapter_options.html:34
+msgid "Move down"
+msgstr "Flytta ner"
+
+#: admin/resources/templates/chapter_field.html:15
+#: new_hire/templates/new_hire_resource_detail.html:15
+msgid "Chapters"
+msgstr "Kapitel"
+
+#: admin/resources/templates/chapter_field.html:33
+msgid "Folders can't have content"
+msgstr "Mappar kan inte ha innehåll"
+
+#: admin/resources/templates/chapter_field.html:38
+msgid "The question you want to ask:"
+msgstr "Frågan du vill ställa:"
+
+#: admin/resources/templates/chapter_field.html:56
+msgid "Add option"
+msgstr "Lägg till alternativ"
+
+#: admin/resources/templates/chapter_field.html:58
+msgid "Add question"
+msgstr "Lägg till fråga"
+
+#: admin/resources/templates/resource_update.html:45
+#: admin/sequences/templates/sequence.html:354
+msgid "Start typing here..."
+msgstr "Börja skriva här..."
+
+#: admin/resources/templates/resource_update.html:46
+#: admin/sequences/templates/sequence.html:355
+msgid "New item"
+msgstr "Nytt objekt"
+
+#: admin/resources/views.py:21
+msgid "Resource items"
+msgstr "Resurser"
+
+#: admin/resources/views.py:31 admin/resources/views.py:45
+msgid "Resource item has been updated"
+msgstr "Resursen har uppdaterats"
+
+#: admin/resources/views.py:35
+msgid "Create resource item"
+msgstr "Skapa resurs"
+
+#: admin/resources/views.py:49
+msgid "Update resource item"
+msgstr "Uppdatera resurs"
+
+#: admin/resources/views.py:57
+msgid "Resource item has been removed"
+msgstr "Resursen har tagits bort"
+
+#: admin/sequences/emails.py:27 admin/sequences/models.py:312
+msgid "Here is an update!"
+msgstr "Här kommer en uppdatering!"
+
+#: admin/sequences/emails.py:39
+msgid "Todo item"
+msgstr "Att göra-uppgift"
+
+#: admin/sequences/emails.py:41
+#: admin/sequences/templates/_sequence_templates_list.html:5
+msgid "Todo items"
+msgstr "Att göra-uppgifter"
+
+#: admin/sequences/emails.py:62 slack_bot/slack_resource.py:86
+msgid "Resource"
+msgstr "Resurs"
+
+#: admin/sequences/emails.py:82
+msgid "Badge"
+msgstr "Utmärkelse"
+
+#: admin/sequences/emails.py:82
+#: admin/sequences/templates/_sequence_templates_list.html:21
+#: users/templates/admin_base.html:112
+msgid "Badges"
+msgstr "Utmärkelser"
+
+#: admin/sequences/forms.py:77
+msgid "Must be in a 5 minute interval."
+msgstr "Måste anges i 5-minutersintervall."
+
+#: admin/sequences/forms.py:92
+msgid "You cannot use 0 or less. The day before starting is 1 and the first workday is 1"
+msgstr "Du kan inte ange 0 eller mindre. Dagen före start är 1 och första arbetsdagen är 1"
+
+#: admin/sequences/forms.py:110
+#, python-format
+msgid "Time must be in an interval of 5 minutes. %(minutes)s must end in 0 or 5."
+msgstr "Tiden måste anges i 5-minutersintervall. %(minutes)s måste sluta på 0 eller 5."
+
+#: admin/sequences/forms.py:128
+msgid "You must add at least one to do item"
+msgstr "Du måste lägga till minst en att göra-uppgift"
+
+#: admin/sequences/forms.py:132
+msgid "You must add at least one admin task"
+msgstr "Du måste lägga till minst en administratörsuppgift"
+
+#: admin/sequences/forms.py:136
+msgid "Both the time and days have to be filled in."
+msgstr "Både tid och antal dagar måste fyllas i."
+
+#: admin/sequences/forms.py:145
+msgid "On/Before employee's last day"
+msgstr "På eller före medarbetarens sista dag"
+
+#: admin/sequences/forms.py:146
+msgid "Based on one or more to do items"
+msgstr "Baserat på en eller flera att göra-uppgifter"
+
+#: admin/sequences/forms.py:147 admin/sequences/models.py:724
+msgid "Based on one or more admin tasks"
+msgstr "Baserat på en eller flera administratörsuppgifter"
+
+#: admin/sequences/forms.py:148 admin/sequences/models.py:725
+msgid "When all integrations have been revoked"
+msgstr "När alla integrationer har återkallats"
+
+#: admin/sequences/forms.py:150
+msgid "Enter 0 for the last day"
+msgstr "Ange 0 för sista dagen"
+
+#: admin/sequences/forms.py:151
+msgid "Amount of days before"
+msgstr "Antal dagar före"
+
+#: admin/sequences/forms.py:159
+msgid "Their last day is 0. You cannot go below that."
+msgstr "Medarbetarens sista dag är 0. Du kan inte ange ett lägre värde."
+
+#: admin/sequences/forms.py:172 admin/sequences/models.py:509
+msgid "Due date"
+msgstr "Förfallodatum"
+
+#: admin/sequences/models.py:39
+msgid "Onboarding sequence"
+msgstr "Onboardingsekvens"
+
+#: admin/sequences/models.py:40
+msgid "Offboarding sequence"
+msgstr "Offboardingsekvens"
+
+#: admin/sequences/models.py:282
+msgid "Text"
+msgstr "SMS"
+
+#: admin/sequences/models.py:285 admin/sequences/models.py:466
+msgid "New hire/User to be offboarded"
+msgstr "Nyanställd/användare under offboarding"
+
+#: admin/sequences/models.py:289 admin/sequences/models.py:304
+#: admin/to_do/models.py:22
+msgid "Slack channel"
+msgstr "Slack-kanal"
+
+#: admin/sequences/models.py:294
+msgid "Send via"
+msgstr "Skicka via"
+
+#: admin/sequences/models.py:297
+msgid "Send to"
+msgstr "Skicka till"
+
+#: admin/sequences/models.py:310
+msgid "Subject"
+msgstr "Ämne"
+
+#: admin/sequences/models.py:316
+msgid "For"
+msgstr "För"
+
+#: admin/sequences/models.py:494
+msgid "Send email or Slack message to extra user?"
+msgstr "Skicka e-post eller Slack-meddelande till en extra användare?"
+
+#: admin/sequences/models.py:587
+msgid "Leave empty to automatically check the integration as created/removed."
+msgstr "Lämna tomt för att automatiskt markera integrationen som skapad/borttagen."
+
+#: admin/sequences/models.py:663
+#, python-format
+msgid "Create integration: %(integration_name)s"
+msgstr "Skapa integration: %(integration_name)s"
+
+#: admin/sequences/models.py:720
+msgid "After new hire has started"
+msgstr "Efter att den nyanställda har börjat"
+
+#: admin/sequences/models.py:721
+msgid "Based on one or more to do item(s)"
+msgstr "Baserat på en eller flera att göra-uppgifter"
+
+#: admin/sequences/models.py:722
+msgid "Before the new hire has started"
+msgstr "Innan den nyanställda har börjat"
+
+#: admin/sequences/models.py:723
+msgid "Without trigger"
+msgstr "Utan utlösare"
+
+#: admin/sequences/models.py:731
+msgid "Block type"
+msgstr "Blocktyp"
+
+#: admin/sequences/models.py:733
+msgid "Amount of days before/after"
+msgstr "Antal dagar före/efter"
+
+#: admin/sequences/models.py:734
+msgid "At"
+msgstr "Klockan"
+
+#: admin/sequences/models.py:737
+msgid "Trigger after these to do items have been completed:"
+msgstr "Utlös efter att dessa att göra-uppgifter har slutförts:"
+
+#: admin/sequences/models.py:742
+msgid "Trigger after these admin todo items have been completed:"
+msgstr "Utlös efter att dessa administratörsuppgifter har slutförts:"
+
+#: admin/sequences/offboarding_views.py:21
+msgid "Offboarding sequence items"
+msgstr "Objekt i offboardingsekvens"
+
+#: admin/sequences/tasks.py:73
+#, python-format
+msgid "*Congrats, you unlocked: %(item_name)s *"
+msgstr "*Grattis, du har låst upp: %(item_name)s *"
+
+#: admin/sequences/tasks.py:93 admin/sequences/tasks.py:95
+#: admin/sequences/tasks.py:103 admin/sequences/tasks.py:114
+#: admin/sequences/tasks.py:116
+msgid "Here are some new items for you!"
+msgstr "Här är några nya objekt för dig!"
+
+#: admin/sequences/templates/_condition_body.html:8
+msgid "employee"
+msgstr "medarbetare"
+
+#: admin/sequences/templates/_condition_line_item.html:9
+msgid "User will be revoked access from this integration"
+msgstr "Användarens åtkomst till den här integrationen återkallas"
+
+#: admin/sequences/templates/_condition_line_item.html:28
+#: admin/settings/templates/org_welcome_message_update.html:27
+msgid "Send test message"
+msgstr "Skicka testmeddelande"
+
+#: admin/sequences/templates/_item_form.html:8
+msgid "No additional data needed."
+msgstr "Inga ytterligare uppgifter behövs."
+
+#: admin/sequences/templates/_item_form.html:14
+msgid "Form couldn't be rendered because of an error"
+msgstr "Formuläret kunde inte visas på grund av ett fel"
+
+#: admin/sequences/templates/_sequence_condition.html:18
+#, python-format
+msgid "On day %(days)s at %(time)s"
+msgstr "På dag %(days)s kl. %(time)s"
+
+#: admin/sequences/templates/_sequence_condition.html:35
+#, python-format
+msgid "%(days)s days before starting at %(time)s"
+msgstr "%(days)s dag(ar) före start kl. %(time)s"
+
+#: admin/sequences/templates/_sequence_condition.html:37
+#, python-format
+msgid "On termination day at %(time)s"
+msgstr "På slutdagen kl. %(time)s"
+
+#: admin/sequences/templates/_sequence_condition.html:39
+#, python-format
+msgid "%(days)s workday(s) before termination at %(time)s"
+msgstr "%(days)s arbetsdag(ar) före slutdagen kl. %(time)s"
+
+#: admin/sequences/templates/_sequence_condition.html:44
+msgid "Without any trigger - assign directly"
+msgstr "Utan utlösare – tilldela direkt"
+
+#: admin/sequences/templates/_sequence_templates_list.html:3
+#: users/templates/admin_base.html:92
+msgid "Templates"
+msgstr "Mallar"
+
+#: admin/sequences/templates/_sequence_templates_list.html:3
+msgid "Drag and drop the items below into the sequence blocks to add them"
+msgstr "Dra och släpp objekten nedan i sekvensblocken för att lägga till dem"
+
+#: admin/sequences/templates/_sequence_templates_list.html:31
+msgid "Slack message"
+msgstr "Slack-meddelande"
+
+#: admin/sequences/templates/_sequence_templates_list.html:34
+msgid "Text message"
+msgstr "SMS-meddelande"
+
+#: admin/sequences/templates/_sequence_templates_list.html:37
+msgid "Email message"
+msgstr "E-postmeddelande"
+
+#: admin/sequences/templates/_sequence_templates_list.html:40
+#: admin/settings/templates/settings_base.html:15 admin/settings/views.py:327
+msgid "Integrations"
+msgstr "Integrationer"
+
+#: admin/sequences/templates/_sequence_templates_list.html:75
+msgid "Drag this unto a sequence block to create new item"
+msgstr "Dra detta till ett sekvensblock för att skapa ett nytt objekt"
+
+#: admin/sequences/templates/_sequence_templates_list.html:81
+msgid "Create new one"
+msgstr "Skapa ny"
+
+#: admin/sequences/templates/sequence.html:26
+msgid "All changes will be automatically saved. This doesn't impact current new hires."
+msgstr "Alla ändringar sparas automatiskt. Detta påverkar inte nuvarande nyanställda."
+
+#: admin/sequences/templates/sequence.html:28
+msgid "All changes will be automatically saved. This doesn't impact employees whom are currently being terminated."
+msgstr "Alla ändringar sparas automatiskt. Detta påverkar inte medarbetare som redan håller på att avsluta sin anställning."
+
+#: admin/sequences/templates/sequence.html:136
+msgid "Add block"
+msgstr "Lägg till block"
+
+#: admin/sequences/templates/sequence.html:153
+msgid "Block"
+msgstr "Block"
+
+#: admin/sequences/templates/sequence.html:168
+msgid "Item"
+msgstr "Objekt"
+
+#: admin/sequences/views.py:52
+msgid "Onboarding sequence items"
+msgstr "Objekt i onboardingsekvens"
+
+#: admin/sequences/views.py:87
+msgid "Sequence"
+msgstr "Sekvens"
+
+#: admin/settings/forms.py:16 organization/forms.py:14
+#: organization/models.py:34 users/models.py:151
+msgid "Timezone"
+msgstr "Tidszon"
+
+#: admin/settings/forms.py:19
+msgid "Sequences that are preselected for all new hires:"
+msgstr "Sekvenser som är förvalda för alla nyanställda:"
+
+#: admin/settings/forms.py:157 admin/settings/forms.py:170 users/models.py:118
+msgid "Administrator"
+msgstr "Administratör"
+
+#: admin/settings/forms.py:189
+msgid "You can use &#123;&#123; first_name &#125;&#125;, &#123;&#123; last_name &#125;&#125;, &#123;&#123; position &#125;&#125;, &#123;&#123; department &#125;&#125;, &#123;&#123; manager &#125;&#125;, and &#123;&#123; buddy &#125;&#125; in the editor. It will be replaced by the values corresponding to the new hire."
+msgstr "Du kan använda &#123;&#123; first_name &#125;&#125;, &#123;&#123; last_name &#125;&#125;, &#123;&#123; position &#125;&#125;, &#123;&#123; department &#125;&#125;, &#123;&#123; manager &#125;&#125; och &#123;&#123; buddy &#125;&#125; i redigeraren. De ersätts med motsvarande värden för den nyanställda."
+
+#: admin/settings/templates/_personal_tabs.html:4 organization/forms.py:17
+#: organization/models.py:28 users/models.py:160
+msgid "Language"
+msgstr "Språk"
+
+#: admin/settings/templates/_personal_tabs.html:8
+msgid "Two-factor authentication"
+msgstr "Tvåfaktorsautentisering"
+
+#: admin/settings/templates/integration-delete.html:11
+msgid "Are you sure you want to remove this integration?"
+msgstr "Vill du ta bort den här integrationen?"
+
+#: admin/settings/templates/integration-delete.html:13
+msgid "Disconnect integration"
+msgstr "Koppla från integration"
+
+#: admin/settings/templates/settings_admins.html:11 users/models.py:166
+msgid "Role"
+msgstr "Roll"
+
+#: admin/settings/templates/settings_admins_create.html:12
+msgid "Add administrator"
+msgstr "Lägg till administratör"
+
+#: admin/settings/templates/settings_admins_update.html:12
+msgid "Update administrator"
+msgstr "Uppdatera administratör"
+
+#: admin/settings/templates/settings_base.html:11
+msgid "General"
+msgstr "Allmänt"
+
+#: admin/settings/templates/settings_base.html:13
+msgid "Welcome messages"
+msgstr "Välkomstmeddelanden"
+
+#: admin/settings/templates/settings_base.html:14
+msgid "Personal"
+msgstr "Personligt"
+
+#: admin/settings/templates/settings_base.html:16 admin/settings/views.py:96
+msgid "Administrators"
+msgstr "Administratörer"
+
+#: admin/settings/templates/settings_integrations.html:10
+msgid "Official Integrations"
+msgstr "Officiella integrationer"
+
+#: admin/settings/templates/settings_integrations.html:20
+msgid "Manually add Slack channel"
+msgstr "Lägg till Slack-kanal manuellt"
+
+#: admin/settings/templates/settings_integrations.html:24
+msgid "Update Slack channels list"
+msgstr "Uppdatera lista över Slack-kanaler"
+
+#: admin/settings/templates/settings_integrations.html:31
+#: admin/settings/templates/settings_integrations.html:82
+#: admin/settings/templates/settings_integrations.html:133
+msgid "Remove"
+msgstr "Ta bort"
+
+#: admin/settings/templates/settings_integrations.html:35
+#: admin/settings/views.py:367 admin/settings/views.py:405
+msgid "Enable"
+msgstr "Aktivera"
+
+#: admin/settings/templates/settings_integrations.html:49
+msgid "Custom integrations"
+msgstr "Anpassade integrationer"
+
+#: admin/settings/templates/settings_integrations.html:69
+msgid "Run a lookup against every user and store any IDs returned by the API? This will call the external API once per user."
+msgstr "Vill du göra en sökning för varje användare och spara alla ID:n som returneras av API:et? Det här anropar det externa API:et en gång per användare."
+
+#: admin/settings/templates/settings_integrations.html:74
+msgid "Backfill IDs"
+msgstr "Fyll i saknade ID:n"
+
+#: admin/settings/templates/settings_integrations.html:79
+#: admin/settings/templates/settings_integrations.html:121
+msgid "Update manifest"
+msgstr "Uppdatera manifest"
+
+#: admin/settings/templates/settings_integrations.html:88
+msgid "No custom integrations yet"
+msgstr "Inga anpassade integrationer ännu"
+
+#: admin/settings/templates/settings_integrations.html:101
+msgid "Inactive/Test integrations"
+msgstr "Inaktiva/testintegrationer"
+
+#: admin/settings/templates/settings_integrations.html:124
+msgid "Live edit and test integration"
+msgstr "Redigera och testa integration live"
+
+#: admin/settings/templates/settings_integrations.html:129
+msgid "Make active"
+msgstr "Aktivera"
+
+#: admin/settings/templates/settings_integrations.html:139
+msgid "No test/debug integrations yet"
+msgstr "Inga test- eller felsökningsintegrationer ännu"
+
+#: admin/settings/templates/settings_integrations.html:146
+msgid "Create integration from scratch"
+msgstr "Skapa integration från grunden"
+
+#: admin/settings/templates/slack_channel_create.html:8
+#: admin/settings/templates/token_create.html:8
+#: admin/settings/templates/update_initial_data_form.html:8
+msgid "Live edit and test"
+msgstr "Redigera och testa live"
+
+#: admin/settings/templates/slack_channel_create.html:16
+msgid "Existing Slack channels"
+msgstr "Befintliga Slack-kanaler"
+
+#: admin/settings/templates/slack_channel_create.html:18
+msgid "No channels yet"
+msgstr "Inga kanaler ännu"
+
+#: admin/settings/templates/token_create.html:20
+msgid "Redirect URL:"
+msgstr "Omdirigerings-URL:"
+
+#: admin/settings/templates/update_initial_data_form.html:21
+msgid "There are no items that can be changed"
+msgstr "Det finns inga objekt som kan ändras"
+
+#: admin/settings/templates/update_initial_data_form.html:29
+msgid "Secret values"
+msgstr "Hemliga värden"
+
+#: admin/settings/templates/update_initial_data_form.html:32
+msgid "Secret values that have already been saved. You can remove them to re-enter them"
+msgstr "Hemliga värden som redan har sparats. Du kan ta bort dem för att ange dem igen"
+
+#: admin/settings/views.py:54
+msgid "Organization info has been updated"
+msgstr "Organisationsinformationen har uppdaterats"
+
+#: admin/settings/views.py:69
+msgid "General Updates"
+msgstr "Allmänna uppdateringar"
+
+#: admin/settings/views.py:78
+msgid "Slackbot settings have been updated"
+msgstr "Inställningarna för Slack-boten har uppdaterats"
+
+#: admin/settings/views.py:130
+msgid "Admin/Manager has been created"
+msgstr "Administratör/chef har skapats"
+
+#: admin/settings/views.py:135
+msgid "Add Administrator"
+msgstr "Lägg till administratör"
+
+#: admin/settings/views.py:145
+msgid "Admin/Manager has been changed"
+msgstr "Administratör/chef har ändrats"
+
+#: admin/settings/views.py:149
+msgid "Change Administrator"
+msgstr "Ändra administratör"
+
+#: admin/settings/views.py:161
+msgid "Admin is now a normal user"
+msgstr "Administratören är nu en vanlig användare"
+
+#: admin/settings/views.py:177
+msgid "Message has been updated"
+msgstr "Meddelandet har uppdaterats"
+
+#: admin/settings/views.py:191
+msgid "Update welcome messages"
+msgstr "Uppdatera välkomstmeddelanden"
+
+#: admin/settings/views.py:259
+msgid "Your default language has been updated"
+msgstr "Ditt standardspråk har uppdaterats"
+
+#: admin/settings/views.py:275
+msgid "Update your default language"
+msgstr "Uppdatera ditt standardspråk"
+
+#: admin/settings/views.py:284 admin/settings/views.py:296
+#: admin/settings/views.py:306 admin/settings/views.py:317
+msgid "TOTP 2FA"
+msgstr "TOTP 2FA"
+
+#: admin/settings/views.py:359
+msgid "Slack has now been connected, check if you got a message from your bot!"
+msgstr "Slack är nu anslutet – kontrollera om du har fått ett meddelande från din bot!"
+
+#: admin/settings/views.py:365
+msgid "Slack bot setup"
+msgstr "Konfiguration av Slack-bot"
+
+#: admin/settings/views.py:387
+msgid "Newly added channels have been added. Make sure the bot has been added to that channel too if you want it to post/get info there!"
+msgstr "Nya kanaler har lagts till. Se till att boten också har lagts till i kanalen om du vill att den ska kunna skicka och hämta information där!"
+
+#: admin/settings/views.py:398
+msgid "Slack channel has been added"
+msgstr "Slack-kanalen har lagts till"
+
+#: admin/settings/views.py:403
+msgid "Slack channels"
+msgstr "Slack-kanaler"
+
+#: admin/to_do/forms.py:58
+msgid "Please select a channel to send the message to"
+msgstr "Välj en kanal att skicka meddelandet till"
+
+#: admin/to_do/forms.py:67
+msgid "Let your new hire now that the answers are going to be shared with the team!"
+msgstr "Meddela den nyanställda att svaren kommer att delas med teamet!"
+
+#: admin/to_do/models.py:12
+msgid "Due on day"
+msgstr "Förfaller på dag"
+
+#: admin/to_do/models.py:16
+msgid "Post new hire's answers from form (if applicable) back to Slack channel"
+msgstr "Publicera den nyanställdas formulärsvar (om tillämpligt) i Slack-kanalen"
+
+#: admin/to_do/templates/upload_field.html:16
+msgid "Current file:"
+msgstr "Nuvarande fil:"
+
+#: admin/to_do/templates/upload_field.html:25
+#: new_hire/templates/_content.html:105
+msgid "Upload"
+msgstr "Ladda upp"
+
+#: admin/to_do/templates/upload_field.html:40
+msgid "File storage has not been set up. Please read the docs."
+msgstr "Fillagring har inte konfigurerats. Läs dokumentationen."
+
+#: admin/to_do/templates/upload_field.html:40
+msgid "Set up object storage"
+msgstr "Konfigurera objektlagring"
+
+#: admin/to_do/templates/wysiwyg_field.html:11
+msgid "You can use &#123;&#123; first_name &#125;&#125;, &#123;&#123; last_name &#125;&#125;, &#123;&#123; position &#125;&#125;, &#123;&#123; department &#125;&#125;, &#123;&#123; manager &#125;&#125;, and &#123;&#123; buddy &#125;&#125; in the editor. It will be replaced by the values corresponding to the user."
+msgstr "Du kan använda &#123;&#123; first_name &#125;&#125;, &#123;&#123; last_name &#125;&#125;, &#123;&#123; position &#125;&#125;, &#123;&#123; department &#125;&#125;, &#123;&#123; manager &#125;&#125; och &#123;&#123; buddy &#125;&#125; i redigeraren. De ersätts med motsvarande värden för användaren."
+
+#: admin/to_do/views.py:31
+msgid "To do item has been created"
+msgstr "Att göra-uppgiften har skapats"
+
+#: admin/to_do/views.py:35
+msgid "Create to do item"
+msgstr "Skapa att göra-uppgift"
+
+#: admin/to_do/views.py:45
+msgid "To do item has been updated"
+msgstr "Att göra-uppgiften har uppdaterats"
+
+#: admin/to_do/views.py:49
+msgid "Update to do item"
+msgstr "Uppdatera att göra-uppgift"
+
+#: admin/to_do/views.py:57
+msgid "To do item has been removed"
+msgstr "Att göra-uppgiften har tagits bort"
+
+#: back/settings.py:464
+msgid "English"
+msgstr "Engelska"
+
+#: back/settings.py:465
+msgid "Dutch"
+msgstr "Nederländska"
+
+#: back/settings.py:466
+msgid "French"
+msgstr "Franska"
+
+#: back/settings.py:467
+msgid "German"
+msgstr "Tyska"
+
+#: back/settings.py:468
+msgid "Turkish"
+msgstr "Turkiska"
+
+#: back/settings.py:469
+msgid "Portuguese"
+msgstr "Portugisiska"
+
+#: back/settings.py:470
+msgid "Japanese"
+msgstr "Japanska"
+
+#: back/settings.py:471
+msgid "Spanish"
+msgstr "Spanska"
+
+#: back/settings.py:472
+msgid "Czech"
+msgstr "Tjeckiska"
+
+#: back/settings.py:473
+msgid "Swedish"
+msgstr "Svenska"
+
+#: back/templatetags/general.py:77
+msgid "Due today"
+msgstr "Förfaller idag"
+
+#: back/templatetags/general.py:79
+msgid "Due tomorrow"
+msgstr "Förfaller imorgon"
+
+#: back/templatetags/general.py:80
+msgid "Due on "
+msgstr "Förfaller "
+
+#: back/templatetags/model_functions.py:12
+msgid "N/A"
+msgstr "Ej angivet"
+
+#: back/templatetags/model_functions.py:21
+msgid "Could not find answer"
+msgstr "Kunde inte hitta svaret"
+
+#: misc/templates/_paginator.html:10
+msgid "prev"
+msgstr "Föregående"
+
+#: misc/templates/_paginator.html:20
+msgid "last"
+msgstr "Sista"
+
+#: new_hire/templates/_colleague_intro.html:25
+#: new_hire/templates/_new_hire_colleagues_search.html:25
+#: new_hire/templates/_new_hire_colleagues_search.html:56
+msgid "Call"
+msgstr "Ring"
+
+#: new_hire/templates/_content.html:40
+msgid "Sorry, your browser doesn't support embedded videos."
+msgstr "Tyvärr stöder din webbläsare inte inbäddade videor."
+
+#: new_hire/templates/_content.html:67
+msgid "You have already completed this form"
+msgstr "Du har redan fyllt i det här formuläret"
+
+#: new_hire/templates/_content.html:109
+msgid "File storage has not been set up. Please ask your supervisor."
+msgstr "Fillagring har inte konfigurerats. Kontakta din chef."
+
+#: new_hire/templates/_new_hire_colleagues_search.html:65
+msgid "No search results found"
+msgstr "Inga sökresultat hittades"
+
+#: new_hire/templates/_new_hire_resources_search.html:17
+msgid "See resource"
+msgstr "Visa resurs"
+
+#: new_hire/templates/_new_hire_resources_search.html:25
+msgid "We couldn't find any matching items"
+msgstr "Vi kunde inte hitta några matchande objekt"
+
+#: new_hire/templates/new_hire_base.html:9 users/templates/admin_base.html:9
+#: users/templates/no_login_base.html:9
+msgid "Employee onboarding"
+msgstr "Medarbetaronboarding"
+
+#: new_hire/templates/new_hire_base.html:109 users/templates/admin_base.html:57
+msgid "Logout"
+msgstr "Logga ut"
+
+#: new_hire/templates/new_hire_preboarding.html:66
+#: new_hire/templates/new_hire_to_do.html:47
+#: new_hire/templates/slack_form.html:38 users/templates/admin_base.html:306
+msgid "uploading..."
+msgstr "laddar upp..."
+
+#: new_hire/templates/new_hire_resource_detail.html:46
+msgid "Answers saved successfully! Click on 'next' to continue."
+msgstr "Svaren har sparats! Klicka på 'Nästa' för att fortsätta."
+
+#: new_hire/templates/new_hire_resource_detail.html:54 new_hire/views.py:271
+#: slack_bot/slack_resource.py:96 slack_bot/views.py:686
+msgid "Next"
+msgstr "Nästa"
+
+#: new_hire/templates/new_hire_resources.html:38
+msgid "Search through resources"
+msgstr "Sök bland resurser"
+
+#: new_hire/templates/new_hire_to_do.html:18
+msgid "I have completed this item!"
+msgstr "Jag har slutfört den här uppgiften!"
+
+#: new_hire/templates/new_hire_to_do.html:22
+msgid "You have already completed this item"
+msgstr "Du har redan slutfört den här uppgiften"
+
+#: new_hire/templates/new_hire_to_dos.html:13
+msgid "You have completed all to do items"
+msgstr "Du har slutfört alla att göra-uppgifter"
+
+#: new_hire/templates/new_hire_to_dos.html:20
+msgid "Overdue"
+msgstr "Försenade"
+
+#: new_hire/templates/new_hire_to_dos.html:35
+msgid "Not urgent"
+msgstr "Inte brådskande"
+
+#: new_hire/views.py:84
+msgid "Things you need to do"
+msgstr "Saker du behöver göra"
+
+#: new_hire/views.py:133
+msgid "This form could not be processed - invalid items"
+msgstr "Det här formuläret kunde inte behandlas – ogiltiga objekt"
+
+#: new_hire/views.py:139
+msgid "You have submitted this form successfully"
+msgstr "Formuläret har skickats"
+
+#: new_hire/views.py:273
+msgid "Restart"
+msgstr "Starta om"
+
+#: new_hire/views.py:379
+msgid "You have completed this course!"
+msgstr "Du har slutfört den här kursen!"
+
+#: organization/models.py:42
+msgid "Base color"
+msgstr "Basfärg"
+
+#: organization/models.py:45
+msgid "Accent color"
+msgstr "Accentfärg"
+
+#: organization/models.py:48
+msgid "Bot color"
+msgstr "Botfärg"
+
+#: organization/models.py:51
+msgid "Logo"
+msgstr "Logotyp"
+
+#: organization/models.py:56
+msgid "Send email to new hire with login credentials"
+msgstr "Skicka e-post till den nyanställda med inloggningsuppgifter"
+
+#: organization/models.py:58
+msgid "This is essential if you want your new hires to login to the dashboard (disable if using Slack)"
+msgstr "Detta krävs om du vill att nyanställda ska kunna logga in på översikten (inaktivera om du använder Slack)"
+
+#: organization/models.py:64
+msgid "Send email to new hire with updates"
+msgstr "Skicka e-post med uppdateringar till den nyanställda"
+
+#: organization/models.py:65
+msgid "Think of new tasks that got assigned, new resources, badges... "
+msgstr "Till exempel nya tilldelade uppgifter, nya resurser, utmärkelser... "
+
+#: organization/models.py:69
+msgid "Send email to new hire when tasks are overdue"
+msgstr "Skicka e-post till den nyanställda när uppgifter är försenade"
+
+#: organization/models.py:70
+msgid "These are daily emails, until all overdue tasks are completed."
+msgstr "Det här är dagliga e-postmeddelanden tills alla försenade uppgifter har slutförts."
+
+#: organization/models.py:77
+msgid "Add 'todo' and 'resource' buttons to the first message that's being sent to the new hire."
+msgstr "Lägg till knapparna 'att göra' och 'resurser' i det första meddelandet som skickas till den nyanställda."
+
+#: organization/models.py:84
+msgid "Send a Slack message to the team to collect personal welcome messages from colleages."
+msgstr "Skicka ett Slack-meddelande till teamet för att samla in personliga välkomstmeddelanden från kollegor."
+
+#: organization/models.py:91
+msgid "Send a Slack message to the team on the day the new hire starts"
+msgstr "Skicka ett Slack-meddelande till teamet samma dag som den nyanställda börjar"
+
+#: organization/models.py:96
+msgid "Create a new hire when they join your Slack team"
+msgstr "Skapa en nyanställd när personen går med i ditt Slack-team"
+
+#: organization/models.py:97
+msgid "If the user does not exist yet"
+msgstr "Om användaren inte finns ännu"
+
+#: organization/models.py:101
+msgid "Create new hires without needing confirm from a user"
+msgstr "Skapa nyanställda utan att kräva bekräftelse från en användare"
+
+#: organization/models.py:106
+msgid "User to sent new hire account requests to"
+msgstr "Användare som förfrågningar om konton för nyanställda skickas till"
+
+#: organization/models.py:113
+msgid "This is the default channel where the bot will post messages in"
+msgstr "Det här är standardkanalen där boten publicerar meddelanden"
+
+#: organization/models.py:122
+msgid "This is the channel where the bot will send birthday wishes in. "
+msgstr "Det här är kanalen där boten skickar födelsedagshälsningar. "
+
+#: organization/models.py:125
+msgid "Leave blank to disable this. Timing is based on when this was enabled."
+msgstr "Lämna tomt för att inaktivera detta. Tidpunkten baseras på när funktionen aktiverades."
+
+#: organization/models.py:135
+msgid "Base email template"
+msgstr "Grundmall för e-post"
+
+#: organization/models.py:137
+msgid "Leave blank to use the default one. See documentation if you want to use your own."
+msgstr "Lämna tomt för att använda standardmallen. Se dokumentationen om du vill använda en egen."
+
+#: organization/models.py:207
+msgid "pre-boarding"
+msgstr "preboarding"
+
+#: organization/models.py:208
+msgid "new hire welcome"
+msgstr "välkommen (nyanställd)"
+
+#: organization/models.py:209
+msgid "text welcome"
+msgstr "SMS – välkommen"
+
+#: organization/models.py:210
+msgid "slack welcome"
+msgstr "Slack – välkommen"
+
+#: organization/models.py:211
+msgid "slack knowledge"
+msgstr "Slack – kunskapsbas"
+
+#: organization/models.py:213 users/models.py:137
+msgid "Message"
+msgstr "Meddelande"
+
+#: organization/models.py:292
+msgid "A new to do item has been added"
+msgstr "En ny att göra-uppgift har lagts till"
+
+#: organization/models.py:293
+msgid "To do item has been marked as completed"
+msgstr "Att göra-uppgiften har markerats som slutförd"
+
+#: organization/models.py:294
+msgid "A new resource item has been added"
+msgstr "En ny resurs har lagts till"
+
+#: organization/models.py:295
+msgid "Course has been completed"
+msgstr "Kursen har slutförts"
+
+#: organization/models.py:296
+msgid "A new badge item has been added"
+msgstr "En ny utmärkelse har lagts till"
+
+#: organization/models.py:299
+msgid "A new introduction item has been added"
+msgstr "En ny introduktion har lagts till"
+
+#: organization/models.py:303
+msgid "A new preboarding item has been added"
+msgstr "Ett nytt preboardingobjekt har lagts till"
+
+#: organization/models.py:307
+msgid "A new appointment item has been added"
+msgstr "Ett nytt möte har lagts till"
+
+#: organization/models.py:309
+msgid "A new hire has been added"
+msgstr "En nyanställd har lagts till"
+
+#: organization/models.py:310
+msgid "A new administrator has been added"
+msgstr "En ny administratör har lagts till"
+
+#: organization/models.py:311
+msgid "A new manager has been added"
+msgstr "En ny chef har lagts till"
+
+#: organization/models.py:312
+msgid "A new admin task has been added"
+msgstr "En ny administratörsuppgift har lagts till"
+
+#: organization/models.py:313
+msgid "A new sequence has been added"
+msgstr "En ny sekvens har lagts till"
+
+#: organization/models.py:314
+msgid "A new hardware item has been added"
+msgstr "Ny hårdvara har lagts till"
+
+#: organization/models.py:315
+msgid "A new hardware item has been removed"
+msgstr "Hårdvara har tagits bort"
+
+#: organization/models.py:316
+msgid "A new email has been sent"
+msgstr "Ett nytt e-postmeddelande har skickats"
+
+#: organization/models.py:317
+msgid "A new text message has been sent"
+msgstr "Ett nytt SMS har skickats"
+
+#: organization/models.py:320
+msgid "A new slack message has been sent"
+msgstr "Ett nytt Slack-meddelande har skickats"
+
+#: organization/models.py:324
+msgid "A new slack message has been updated"
+msgstr "Ett Slack-meddelande har uppdaterats"
+
+#: organization/models.py:328
+msgid "Login credentials have been sent"
+msgstr "Inloggningsuppgifter har skickats"
+
+#: organization/models.py:332
+msgid "Reopened task email has been sent"
+msgstr "E-post om återöppnad uppgift har skickats"
+
+#: organization/models.py:336
+msgid "Task reminder email has been sent"
+msgstr "Påminnelse via e-post om uppgift har skickats"
+
+#: organization/models.py:340
+msgid "Sent new hire credentials email"
+msgstr "Skickade e-post med inloggningsuppgifter till nyanställd"
+
+#: organization/models.py:344
+msgid "Sent new hire preboarding email"
+msgstr "Skickade preboarding-e-post till nyanställd"
+
+#: organization/models.py:348
+msgid "Sent email from sequence"
+msgstr "Skickade e-post från sekvens"
+
+#: organization/models.py:352
+msgid "Sent email with updates to new hire"
+msgstr "Skickade e-post med uppdateringar till nyanställd"
+
+#: organization/models.py:356
+msgid "Sent email to extra person in admin task"
+msgstr "Skickade e-post till extra person i administratörsuppgift"
+
+#: organization/models.py:360
+msgid "Sent email about new person assigned to admin task"
+msgstr "Skickade e-post om ny person tilldelad administratörsuppgift"
+
+#: organization/models.py:364
+msgid "Sent email about new comment on admin task"
+msgstr "Skickade e-post om ny kommentar på administratörsuppgift"
+
+#: organization/models.py:368
+msgid "Sent email about completing integration call"
+msgstr "Skickade e-post om slutfört integrationsanrop"
+
+#: organization/models.py:372
+msgid "Couldn't send text message: number is missing"
+msgstr "Kunde inte skicka SMS: telefonnummer saknas"
+
+#: organization/models.py:376
+msgid "Couldn't send email message: email is missing"
+msgstr "Kunde inte skicka e-postmeddelande: e-postadress saknas"
+
+#: organization/models.py:380
+msgid "Couldn't deliver email message: recipient refused"
+msgstr "Kunde inte leverera e-postmeddelande: mottagaren avvisade meddelandet"
+
+#: organization/models.py:384 organization/models.py:388
+msgid "Couldn't deliver email message: provider error"
+msgstr "Kunde inte leverera e-postmeddelande: fel hos leverantören"
+
+#: organization/models.py:392
+msgid "Couldn't send Slack message"
+msgstr "Kunde inte skicka Slack-meddelande"
+
+#: organization/models.py:396
+msgid "Couldn't update Slack message"
+msgstr "Kunde inte uppdatera Slack-meddelande"
+
+#: organization/models.py:398
+msgid "Integration has been triggered"
+msgstr "Integrationen har utlösts"
+
+#: organization/models.py:401
+msgid "Disable manual integration"
+msgstr "Inaktivera manuell integration"
+
+#: organization/models.py:405
+msgid "Enable manual integration"
+msgstr "Aktivera manuell integration"
+
+#: organization/models.py:407
+msgid "Couldn't complete integration"
+msgstr "Kunde inte slutföra integrationen"
+
+#: organization/models.py:410
+msgid "Integration was blocked due to condition"
+msgstr "Integrationen blockerades på grund av villkor"
+
+#: organization/models.py:414
+msgid "Couldn't send integration notification"
+msgstr "Kunde inte skicka integrationsavisering"
+
+#: organization/templates/notifications.html:17
+msgid "For "
+msgstr "För "
+
+#: organization/templates/notifications.html:17
+msgid "By "
+msgstr "Av "
+
+#: organization/templates/search_results.html:8
+msgid "Search"
+msgstr "Sök"
+
+#: organization/templates/search_results.html:11
+msgid "results"
+msgstr "resultat"
+
+#: organization/templates/search_results.html:19
+msgid "Close"
+msgstr "Stäng"
+
+#: organization/templates/search_results.html:57
+msgid "Nothing found"
+msgstr "Inget hittades"
+
+#: organization/templates/search_results.html:64
+msgid "There are more results that are currently not shown. Please be more specific with your search query."
+msgstr "Det finns fler resultat som inte visas just nu. Gör din sökning mer specifik."
+
+#: organization/views.py:103
+msgid "Not a valid file"
+msgstr "Inte en giltig fil"
+
+#: organization/views.py:137
+msgid "Notifications"
+msgstr "Aviseringar"
+
+#: organization/views.py:138
+msgid "global"
+msgstr "globala"
+
+#: slack_bot/slack_misc.py:13 slack_bot/slack_misc.py:19
+msgid "Select sequences"
+msgstr "Välj sekvenser"
+
+#: slack_bot/slack_misc.py:40
+msgid "Click a button to see more information :)"
+msgstr "Klicka på en knapp för att se mer information :)"
+
+#: slack_bot/slack_resource.py:19
+msgid "View course"
+msgstr "Visa kurs"
+
+#: slack_bot/slack_resource.py:21
+msgid "View resource"
+msgstr "Visa resurs"
+
+#: slack_bot/slack_resource.py:44
+msgid "Select chapter"
+msgstr "Välj kapitel"
+
+#: slack_bot/slack_resource.py:86
+msgid "Course"
+msgstr "Kurs"
+
+#: slack_bot/slack_resource.py:116
+msgid "No resources available"
+msgstr "Inga resurser tillgängliga"
+
+#: slack_bot/slack_resource.py:120
+msgid "No category"
+msgstr "Ingen kategori"
+
+#: slack_bot/slack_resource.py:123 slack_bot/views.py:150
+msgid "Select a category:"
+msgstr "Välj en kategori:"
+
+#: slack_bot/slack_to_do.py:19
+msgid "This task has no deadline."
+msgstr "Den här uppgiften har inget förfallodatum."
+
+#: slack_bot/slack_to_do.py:21
+msgid "This task is overdue"
+msgstr "Den här uppgiften är försenad"
+
+#: slack_bot/slack_to_do.py:23
+msgid "This task is due today"
+msgstr "Den här uppgiften förfaller idag"
+
+#: slack_bot/slack_to_do.py:24
+#, python-format
+msgid "This task needs to be completed in %(amount)s working days"
+msgstr "Den här uppgiften ska slutföras inom %(amount)s arbetsdag(ar)"
+
+#: slack_bot/slack_to_do.py:31 slack_bot/slack_to_do.py:52
+msgid "View details"
+msgstr "Visa detaljer"
+
+#: slack_bot/slack_to_do.py:34
+msgid "Mark completed"
+msgstr "Markera som slutförd"
+
+#: slack_bot/slack_to_do.py:81
+msgid "done"
+msgstr "Klar"
+
+#: slack_bot/slack_to_do.py:100 slack_bot/tasks.py:74 slack_bot/tasks.py:78
+#: slack_bot/views.py:174 slack_bot/views.py:569
+msgid "These are the tasks you need to complete:"
+msgstr "Här är uppgifterna du behöver slutföra:"
+
+#: slack_bot/slack_to_do.py:102 slack_bot/views.py:176 slack_bot/views.py:571
+msgid "I couldn't find any tasks."
+msgstr "Jag kunde inte hitta några uppgifter."
+
+#: slack_bot/tasks.py:63
+msgid "Welcome!"
+msgstr "Välkommen!"
+
+#: slack_bot/tasks.py:117 slack_bot/tasks.py:121
+msgid "Here are some courses that you need to complete"
+msgstr "Här är några kurser som du behöver slutföra"
+
+#: slack_bot/tasks.py:129
+msgid "Good morning! These are the tasks you need to complete. Some to do items are overdue. Please complete those as soon as possible!"
+msgstr "God morgon! Här är uppgifterna du behöver slutföra. Vissa att göra-uppgifter är försenade. Slutför dem så snart som möjligt!"
+
+#: slack_bot/tasks.py:134
+msgid "Good morning! These are the tasks you need to complete today:"
+msgstr "God morgon! Här är uppgifterna du behöver slutföra idag:"
+
+#: slack_bot/tasks.py:162
+#, python-format
+msgid "Just a quick reminder: It's %(name)s's first day today!"
+msgstr "Bara en snabb påminnelse: Idag är första dagen för %(name)s!"
+
+#: slack_bot/tasks.py:168
+#, python-format
+msgid "We got some new hires coming in! %(names)s are starting today!"
+msgstr "Vi har flera nyanställda på väg in! %(names)s börjar idag!"
+
+#: slack_bot/tasks.py:195
+#, python-format
+msgid "It's %(names)s birthday today!"
+msgstr "Idag är det %(names)s födelsedag!"
+
+#: slack_bot/tasks.py:222
+msgid "We got some new hires coming in soon! Make sure to leave a welcome message for them!"
+msgstr "Vi har flera nyanställda som börjar snart! Lämna gärna ett välkomstmeddelande till dem!"
+
+#: slack_bot/tasks.py:227
+#, python-format
+msgid "We have a new hire coming in soon! Make sure to leave a message for %(first_name)s!"
+msgstr "Vi har en nyanställd som börjar snart! Lämna gärna ett meddelande till %(first_name)s!"
+
+#: slack_bot/tasks.py:255
+#, python-format
+msgid " and is our new %(position)s"
+msgstr " och är vår nya %(position)s"
+
+#: slack_bot/tasks.py:260
+#, python-format
+msgid "%(first_name)s starts on %(start_day)s%(footer_extra)s."
+msgstr "%(first_name)s börjar den %(start_day)s%(footer_extra)s."
+
+#: slack_bot/tasks.py:273 slack_bot/views.py:738
+msgid "Welcome this new hire!"
+msgstr "Välkomna den nyanställda!"
+
+#: slack_bot/views.py:90
+msgid ""
+"Happy to help! Here are all the things you can say to me: \n"
+"\n"
+msgstr ""
+"Jag hjälper gärna till! Här är allt du kan säga till mig: \n"
+"\n"
+
+#: slack_bot/views.py:92
+msgid ""
+"*What do I need to do today?*\n"
+"This will show all the tasks you need to do today. I will show you these every day as well, but just incase you want to get them again.\n"
+msgstr ""
+"*Vad behöver jag göra idag?*\n"
+"Det här visar alla uppgifter du behöver göra idag. Jag visar dem för dig varje dag också, men om du vill se dem igen kan du fråga här.\n"
+
+#: slack_bot/views.py:97
+msgid ""
+"*Do I have any to do items that are overdue?*\n"
+"This will show all tasks that should have been completed. Please do those as soon as possible.\n"
+msgstr ""
+"*Har jag några att göra-uppgifter som är försenade?*\n"
+"Det här visar alla uppgifter som borde ha slutförts. Gör dem så snart som möjligt.\n"
+
+#: slack_bot/views.py:101
+msgid ""
+"*Show me all to do items*\n"
+"This will show all tasks\n"
+msgstr ""
+"*Visa alla att göra-uppgifter*\n"
+"Det här visar alla uppgifter\n"
+
+#: slack_bot/views.py:102
+msgid ""
+"*Show me all resources*\n"
+"This will show all resources."
+msgstr ""
+"*Visa alla resurser*\n"
+"Det här visar alla resurser."
+
+#: slack_bot/views.py:116
+msgid "You don't seem to be setup yet. Please ask your supervisor for access."
+msgstr "Det verkar inte som att ditt konto är konfigurerat ännu. Be din chef om åtkomst."
+
+#: slack_bot/views.py:166
+msgid "today"
+msgstr "idag"
+
+#: slack_bot/views.py:168
+msgid "overdue"
+msgstr "försenad"
+
+#: slack_bot/views.py:223
+msgid "Please complete the form first. Click on 'View details' to complete it."
+msgstr "Fyll i formuläret först. Klicka på 'Visa detaljer' för att slutföra det."
+
+#: slack_bot/views.py:274
+msgid "Here is what I found: "
+msgstr "Här är vad jag hittade: "
+
+#: slack_bot/views.py:276
+msgid "Unfortunately, I couldn't find anything."
+msgstr "Tyvärr kunde jag inte hitta något."
+
+#: slack_bot/views.py:351
+#, python-format
+msgid ""
+"Would you like to put this new hire through onboarding?\n"
+"*Name:* %(name)s "
+msgstr ""
+"Vill du starta onboarding för den här nyanställda?\n"
+"*Namn:* %(name)s "
+
+#: slack_bot/views.py:359
+msgid "Yeah!"
+msgstr "Ja!"
+
+#: slack_bot/views.py:364
+msgid "Nope"
+msgstr "Nej"
+
+#: slack_bot/views.py:386
+msgid "New hire options"
+msgstr "Alternativ för nyanställd"
+
+#: slack_bot/views.py:429
+#, python-format
+msgid "You approved the request to onboard %(name)s"
+msgstr "Du godkände begäran om onboarding för %(name)s"
+
+#: slack_bot/views.py:448
+msgid "You denied the request to onboard this person."
+msgstr "Du avslog begäran om onboarding för den här personen."
+
+#: slack_bot/views.py:481 slack_bot/views.py:489
+msgid "Here are your options:"
+msgstr "Här är dina alternativ:"
+
+#: slack_bot/views.py:713
+msgid "Thanks! This has been marked as completed."
+msgstr "Tack! Den har markerats som slutförd."
+
+#: slack_bot/views.py:752
+msgid "What would you like to say to our new hire?"
+msgstr "Vad vill du säga till vår nyanställda?"
+
+#: slack_bot/views.py:796
+msgid "Message has been saved! Your message: \""
+msgstr "Meddelandet har sparats! Ditt meddelande: \""
+
+#: users/emails.py:17
+msgid "Your login credentials!"
+msgstr "Dina inloggningsuppgifter!"
+
+#: users/emails.py:23
+msgid "Someone in your organisation invited you to join ChiefOnboarding.Here are your login details:"
+msgstr "Någon i din organisation har bjudit in dig till ChiefOnboarding. Här är dina inloggningsuppgifter:"
+
+#: users/emails.py:32
+msgid "Username:"
+msgstr "Användarnamn:"
+
+#: users/emails.py:34
+msgid "Password:"
+msgstr "Lösenord:"
+
+#: users/emails.py:36
+msgid "Login URL:"
+msgstr "Inloggnings-URL:"
+
+#: users/emails.py:58
+msgid "Please redo this task"
+msgstr "Gör om den här uppgiften"
+
+#: users/emails.py:64
+#, python-format
+msgid "Hi %(name)s, we have just reopened this task. %(message)s"
+msgstr "Hej %(name)s, vi har precis återöppnat den här uppgiften. %(message)s"
+
+#: users/emails.py:72 users/emails.py:110
+#, python-format
+msgid "<strong>%(task_name)s</strong> <br />Go to your dashboard to complete it"
+msgstr "<strong>%(task_name)s</strong> <br />Gå till din översikt för att slutföra den"
+
+#: users/emails.py:78 users/emails.py:116 users/emails.py:160
+msgid "Dashboard"
+msgstr "Översikt"
+
+#: users/emails.py:93
+msgid "Please complete this task"
+msgstr "Slutför den här uppgiften"
+
+#: users/emails.py:101
+#, python-format
+msgid "Hi %(name)s, Here is a quick reminder of the following task:"
+msgstr "Hej %(name)s, här är en snabb påminnelse om följande uppgift:"
+
+#: users/emails.py:154
+msgid "Username: "
+msgstr "Användarnamn: "
+
+#: users/emails.py:156
+msgid "Password: "
+msgstr "Lösenord: "
+
+#: users/emails.py:184
+#, python-format
+msgid "Welcome to %(name)s!"
+msgstr "Välkommen till %(name)s!"
+
+#: users/emails.py:190
+msgid "See pages"
+msgstr "Visa sidor"
+
+#: users/models.py:120
+msgid "Other"
+msgstr "Övrig"
+
+#: users/models.py:128
+msgid "Birthday"
+msgstr "Födelsedag"
+
+#: users/models.py:133
+msgid "Phone"
+msgstr "Telefon"
+
+#: users/models.py:139
+msgid "Profile image"
+msgstr "Profilbild"
+
+#: users/models.py:142
+msgid "Linkedin"
+msgstr "LinkedIn"
+
+#: users/models.py:145
+msgid "Facebook"
+msgstr "Facebook"
+
+#: users/models.py:148
+msgid "Twitter"
+msgstr "Twitter"
+
+#: users/models.py:157
+msgid "Department"
+msgstr "Avdelning"
+
+#: users/models.py:170
+msgid "An administrator has access to everything. A manager has only access to their new hires and their tasks."
+msgstr "En administratör har åtkomst till allt. En chef har bara åtkomst till sina nyanställda och deras uppgifter."
+
+#: users/models.py:199
+msgid "First working day"
+msgstr "Första arbetsdag"
+
+#: users/models.py:202
+msgid "Termination date"
+msgstr "Slutdatum"
+
+#: users/models.py:205
+msgid "Last day of working"
+msgstr "Sista arbetsdag"
+
+#: users/models.py:562
+msgid "(unknown)"
+msgstr "(okänt)"
+
+#: users/models.py:564
+msgid "(has access)"
+msgstr "(har åtkomst)"
+
+#: users/models.py:566
+msgid "(no access)"
+msgstr "(ingen åtkomst)"
+
+#: users/models.py:646
+#, python-format
+msgid "*Our new hire %(name)s just answered some questions:*"
+msgstr "*Vår nyanställda %(name)s har precis besvarat några frågor:*"
+
+#: users/models.py:659
+#, python-format
+msgid "Our new hire %(name)s just answered some questions:"
+msgstr "Vår nyanställda %(name)s har precis besvarat några frågor:"
+
+#: users/models.py:777
+#, python-format
+msgid "%(amount_of_correct_answers)s correct answers out of %(amount_of_questions)s questions"
+msgstr "Rätt svar: %(amount_of_correct_answers)s av %(amount_of_questions)s"
+
+#: users/templates/account/email/password_reset_key_message.html:2
+msgid "Reset your password!"
+msgstr "Återställ ditt lösenord!"
+
+#: users/templates/account/email/password_reset_key_message.html:3
+msgid "Use this link to change your password:"
+msgstr "Använd den här länken för att ändra ditt lösenord:"
+
+#: users/templates/account/email/password_reset_key_subject.txt:2
+msgid "Reset your password"
+msgstr "Återställ ditt lösenord"
+
+#: users/templates/account/login.html:23
+msgid "Log in"
+msgstr "Logga in"
+
+#: users/templates/account/password_reset.html:8
+msgid "Forgot password"
+msgstr "Glömt lösenord"
+
+#: users/templates/account/password_reset.html:12
+msgid "Forgotten your password? Enter your email address below, and we'll send you an email allowing you to reset it."
+msgstr "Har du glömt ditt lösenord? Ange din e-postadress nedan så skickar vi ett e-postmeddelande som låter dig återställa det."
+
+#: users/templates/account/password_reset.html:20
+msgid "Send me a reset link"
+msgstr "Skicka en återställningslänk"
+
+#: users/templates/account/password_reset.html:26
+msgid "Go back to the log in screen"
+msgstr "Gå tillbaka till inloggningsskärmen"
+
+#: users/templates/account/password_reset_done.html:7
+msgid "Please check your email"
+msgstr "Kontrollera din e-post"
+
+#: users/templates/account/password_reset_done.html:12
+msgid "We have sent you an email. If you have not received it please check your spam folder. Otherwise contact us if you do not receive it in a few minutes."
+msgstr "Vi har skickat ett e-postmeddelande till dig. Om du inte har fått det, kontrollera din skräppostmapp. Kontakta oss om du inte får det inom några minuter."
+
+#: users/templates/account/password_reset_done.html:16
+#: users/templates/account/password_reset_from_key_done.html:14
+msgid "Go back to the login page"
+msgstr "Gå tillbaka till inloggningssidan"
+
+#: users/templates/account/password_reset_from_key.html:11
+msgid "Bad Token"
+msgstr "Ogiltig token"
+
+#: users/templates/account/password_reset_from_key.html:13
+#: users/templates/account/password_reset_from_key_done.html:8
+msgid "Change Password"
+msgstr "Ändra lösenord"
+
+#: users/templates/account/password_reset_from_key.html:20
+#, python-format
+msgid "The password reset link was invalid, possibly because it has already been used.  Please request a <a href=\"%(passwd_reset_url)s\">new password reset</a>."
+msgstr "Länken för lösenordsåterställning var ogiltig, troligen eftersom den redan har använts. Begär en <a href=\"%(passwd_reset_url)s\">ny lösenordsåterställning</a>."
+
+#: users/templates/account/password_reset_from_key.html:30
+msgid "Change password"
+msgstr "Ändra lösenord"
+
+#: users/templates/account/password_reset_from_key_done.html:10
+msgid "Your password is now changed."
+msgstr "Ditt lösenord har nu ändrats."
+
+#: users/templates/account/reauthenticate.html:15
+msgid "To safeguard the security of your account, please enter your password:"
+msgstr "För att skydda säkerheten för ditt konto, ange ditt lösenord:"
+
+#: users/templates/account/reauthenticate.html:25
+msgid "Confirm"
+msgstr "Bekräfta"
+
+#: users/templates/account/signup_closed.html:10
+msgid "Your account doesn't exist"
+msgstr "Ditt konto finns inte"
+
+#: users/templates/account/signup_closed.html:12
+msgid "Please reach out to an admin to create your account. Accounts are not created automatically."
+msgstr "Kontakta en administratör för att skapa ditt konto. Konton skapas inte automatiskt."
+
+#: users/templates/admin_base.html:71
+msgid "People"
+msgstr "Personer"
+
+#: users/templates/admin_base.html:131
+msgid "Onboarding"
+msgstr "Onboarding"
+
+#: users/templates/admin_base.html:162
+msgid "Reports"
+msgstr "Rapporter"
+
+#: users/templates/admin_base.html:167
+msgid "Access report"
+msgstr "Åtkomstrapport"
+
+#: users/templates/admin_base.html:233
+msgid "Documentation"
+msgstr "Dokumentation"
+
+#: users/templates/admin_base.html:238
+msgid "Source code"
+msgstr "Källkod"
+
+#: users/templates/admin_base.html:246
+msgid "ChiefOnboarding"
+msgstr "ChiefOnboarding"
+
+#: users/templates/admin_base.html:371
+msgid "Start typing..."
+msgstr "Börja skriva..."
+
+#: users/templates/mfa/authenticate.html:15
+msgid "Your account is protected by two-factor authentication. Please enter an authenticator code:"
+msgstr "Ditt konto skyddas av tvåfaktorsautentisering. Ange en autentiseringskod:"
+
+#: users/templates/mfa/authenticate.html:18
+msgid "Sign in"
+msgstr "Logga in"
+
+#: users/templates/mfa/index.html:8
+msgid "Authentication using an authenticator app is active."
+msgstr "Autentisering med en autentiseringsapp är aktiv."
+
+#: users/templates/mfa/index.html:10
+msgid "An authenticator app is not active."
+msgstr "Ingen autentiseringsapp är aktiv."
+
+#: users/templates/mfa/index.html:13
+#: users/templates/mfa/totp/deactivate_form.html:21
+msgid "Deactivate"
+msgstr "Inaktivera"
+
+#: users/templates/mfa/index.html:15
+#: users/templates/mfa/totp/activate_form.html:23
+msgid "Activate"
+msgstr "Aktivera"
+
+#: users/templates/mfa/index.html:19
+msgid "Recovery Codes"
+msgstr "Återställningskoder"
+
+#: users/templates/mfa/index.html:22
+#: users/templates/mfa/recovery_codes/index.html:6
+#, python-format
+msgid "There is %(unused_count)s out of %(total_count)s recovery codes available."
+msgid_plural "There are %(unused_count)s out of %(total_count)s recovery codes available."
+msgstr[0] "Det finns %(unused_count)s återställningskod av %(total_count)s kvar."
+msgstr[1] "Det finns %(unused_count)s återställningskoder av %(total_count)s kvar."
+
+#: users/templates/mfa/index.html:25
+msgid "No recovery codes set up."
+msgstr "Inga återställningskoder har konfigurerats."
+
+#: users/templates/mfa/index.html:29
+#: users/templates/mfa/recovery_codes/index.html:9
+msgid "Download codes"
+msgstr "Ladda ner koder"
+
+#: users/templates/mfa/index.html:31
+#: users/templates/mfa/recovery_codes/index.html:11
+msgid "Generate new codes"
+msgstr "Generera nya koder"
+
+#: users/templates/mfa/recovery_codes/generate.html:7
+msgid "You are about to generate a new set of recovery codes for your account."
+msgstr "Du är på väg att generera en ny uppsättning återställningskoder för ditt konto."
+
+#: users/templates/mfa/recovery_codes/generate.html:9
+msgid "This action will invalidate your existing codes."
+msgstr "Den här åtgärden gör dina befintliga koder ogiltiga."
+
+#: users/templates/mfa/recovery_codes/generate.html:11
+msgid "Are you sure?"
+msgstr "Är du säker?"
+
+#: users/templates/mfa/recovery_codes/generate.html:19
+msgid "Generate"
+msgstr "Generera"
+
+#: users/templates/mfa/totp/activate_form.html:11
+msgid "To protect your account with two-factor authentication, scan the QR code below with your authenticator app. Then, input the verification code generated by the app below."
+msgstr "För att skydda ditt konto med tvåfaktorsautentisering, skanna QR-koden nedan med din autentiseringsapp. Ange sedan verifieringskoden som genereras av appen nedan."
+
+#: users/templates/mfa/totp/deactivate_form.html:11
+msgid "You are about to deactivate authenticator app based authentication. Are you sure?"
+msgstr "Du är på väg att inaktivera autentisering med autentiseringsapp. Är du säker?"
+
+#: users/templates/socialaccount/authentication_error.html:10
+msgid "Social Network Login Failure"
+msgstr "Inloggning via socialt nätverk misslyckades"
+
+#: users/templates/socialaccount/authentication_error.html:12
+msgid "An error occurred while attempting to login via your social network account."
+msgstr "Ett fel uppstod vid försök att logga in via ditt konto på ett socialt nätverk."
+
+#: users/templates/socialaccount/login_cancelled.html:10
+msgid "Login Cancelled"
+msgstr "Inloggning avbruten"
+
+#: users/templates/socialaccount/login_cancelled.html:13
+#, python-format
+msgid "You decided to cancel logging in to our site using one of your existing accounts. If this was a mistake, please proceed to <a href=\"%(login_url)s\">sign in</a>."
+msgstr "Du valde att avbryta inloggningen på vår webbplats med ett av dina befintliga konton. Om det var ett misstag kan du fortsätta till <a href=\"%(login_url)s\">inloggningen</a>."
+
+#: users/templates/socialaccount/snippets/login.html:10
+msgid "or"
+msgstr "eller"
+
+#: users/templates/socialaccount/snippets/login.html:20
+#: users/templates/socialaccount/snippets/login.html:33
+msgid "Log in with"
+msgstr "Logga in med"
+
+#: users/templates/socialaccount/snippets/login.html:42
+msgid "Please allow logging in with credentials or set up a third party"
+msgstr "Tillåt inloggning med inloggningsuppgifter eller konfigurera en tredjepartstjänst"
