@@ -22,6 +22,12 @@ Example:
 curl -H "Authorization: Token xxxxxxxxxxxxxxx" https://YOURDOMAIN/api/employees/
 ```
 
+The employees endpoint accepts an optional `status` parameter: `all` (default), `active` (no termination date, or one that hasn't passed yet) or `offboarded` (termination date in the past):
+
+```bash
+curl -H "Authorization: Token xxxxxxxxxxxxxxx" "https://YOURDOMAIN/api/employees/?status=active"
+```
+
 ## API usage example
 
 ### Adding a new hire

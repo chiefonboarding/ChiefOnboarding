@@ -2391,6 +2391,90 @@ def test_colleagues_list_all_types_of_users_show(client, django_user_model, fact
 
 
 @pytest.mark.django_db
+@freeze_time("2024-06-15")
+@pytest.mark.parametrize(
+    "status, shows_current, shows_leaving, shows_former, shows_badge",
+    [
+        ("", True, True, True, True),
+        ("all", True, True, True, True),
+        ("active", True, True, False, False),
+        ("offboarded", False, False, True, False),
+        # Invalid choice shows a form error and no results
+        ("unknown", False, False, False, False),
+    ],
+)
+def test_colleagues_list_filter_by_status(
+    client,
+    admin_factory,
+    employee_factory,
+    status,
+    shows_current,
+    shows_leaving,
+    shows_former,
+    shows_badge,
+):
+    client.force_login(admin_factory())
+
+    current = employee_factory(first_name="Current")
+    # Termination date today or in the future means they still work here
+    leaving = employee_factory(
+        first_name="Leaving", termination_date=datetime(2024, 6, 15).date()
+    )
+    former = employee_factory(
+        first_name="Former", termination_date=datetime(2024, 6, 14).date()
+    )
+
+    url = reverse("people:colleagues")
+    response = client.get(url, {"status": status} if status else {})
+    content = response.content.decode()
+
+    assert response.status_code == 200
+    assert (current.full_name in content) == shows_current
+    assert (leaving.full_name in content) == shows_leaving
+    assert (former.full_name in content) == shows_former
+    # Offboarded badge only shows on the "all" tab
+    assert content.count(">Offboarded</span>") == (1 if shows_badge else 0)
+
+
+@pytest.mark.django_db
+@freeze_time("2024-06-15")
+@patch("admin.people.views.ColleagueListView.paginate_by", 2)
+def test_colleagues_list_counts(client, admin_factory, employee_factory):
+    client.force_login(admin_factory())
+    employee_factory.create_batch(2)
+    employee_factory(termination_date=datetime(2024, 6, 14).date())
+
+    url = reverse("people:colleagues")
+
+    # admin + 3 employees, of which one offboarded
+    response = client.get(url)
+    assert response.context["filter"].form.fields["status"].choices == [
+        ("all", "All (4)"),
+        ("active", "Active (3)"),
+        ("offboarded", "Offboarded (1)"),
+    ]
+    assert "2 / 4" in response.content.decode()
+
+    response = client.get(url, {"status": "offboarded"})
+    assert "1 / 1" in response.content.decode()
+
+
+@pytest.mark.django_db
+@patch("admin.people.views.ColleagueListView.paginate_by", 2)
+def test_colleagues_list_pagination_keeps_status(
+    client, admin_factory, employee_factory
+):
+    client.force_login(admin_factory())
+    employee_factory.create_batch(3)
+
+    url = reverse("people:colleagues")
+    response = client.get(url, {"status": "active"})
+
+    assert response.status_code == 200
+    assert "?status=active&amp;page=2" in response.content.decode()
+
+
+@pytest.mark.django_db
 def test_colleague_create(client, django_user_model, department_factory):
     admin_user = django_user_model.objects.create(role=get_user_model().Role.ADMIN)
     client.force_login(admin_user)

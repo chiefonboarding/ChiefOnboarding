@@ -1,7 +1,13 @@
+{% load i18n %}
 <div class="d-flex py-1 align-items-center">
   {% include "_profile_image.html" %}
   <div class="flex-fill">
-    <div class="font-weight-medium">{{ user.full_name }}</div>
+    <div class="font-weight-medium">
+      {{ user.full_name }}
+      {% if show_offboarded_badge and user.is_offboarded %}
+        <span class="badge bg-secondary-lt ms-1">{% translate "Offboarded" %}</span>
+      {% endif %}
+    </div>
     <div class="text-muted">{{ user.email }}</div>
   </div>
 </div>

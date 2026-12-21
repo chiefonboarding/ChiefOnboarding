@@ -10,6 +10,7 @@ from django.views.generic.base import View
 from django.views.generic.detail import DetailView
 from django.views.generic.edit import CreateView, UpdateView
 from django.views.generic.list import ListView
+from django_filters.views import FilterView
 from django_q.tasks import async_task
 from rest_framework import generics
 from rest_framework.authentication import SessionAuthentication
@@ -37,6 +38,7 @@ from users.mixins import (
 )
 from users.models import ToDoUser
 
+from .filters import ColleagueFilter
 from .forms import (
     ColleagueCreateForm,
     ColleagueUpdateForm,
@@ -48,9 +50,10 @@ from .forms import (
 # See new_hire_views.py for new hire functions!
 
 
-class ColleagueListView(AdminOrManagerPermMixin, ListView):
+class ColleagueListView(AdminOrManagerPermMixin, FilterView):
     template_name = "colleagues.html"
     queryset = get_user_model().objects.all()
+    filterset_class = ColleagueFilter
     paginate_by = settings.COLLEAGUE_PAGINATE_BY
     ordering = ["first_name", "last_name"]
 
@@ -58,6 +61,11 @@ class ColleagueListView(AdminOrManagerPermMixin, ListView):
         context = super().get_context_data(**kwargs)
         context["title"] = _("Colleagues")
         context["subtitle"] = _("people")
+        # Badge is redundant when only one status is shown
+        context["show_offboarded_badge"] = self.request.GET.get("status") not in [
+            "active",
+            "offboarded",
+        ]
         context["slack_active"] = Integration.objects.filter(
             integration=Integration.Type.SLACK_BOT
         ).exists()

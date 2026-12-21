@@ -1,3 +1,5 @@
+from datetime import datetime
+
 import pytest
 from django.contrib.auth import get_user_model
 from django.test import override_settings
@@ -91,6 +93,28 @@ def test_employees_endpoint(setup_rest, new_hire_factory):
         "last_name": new_hire.last_name,
         "email": new_hire.email,
     }
+
+
+@pytest.mark.django_db
+@freeze_time("2024-06-15")
+def test_employees_endpoint_filter_by_status(setup_rest, employee_factory):
+    current = employee_factory()
+    leaving = employee_factory(termination_date=datetime(2024, 6, 20).date())
+    former = employee_factory(termination_date=datetime(2024, 6, 14).date())
+
+    client = setup_rest
+
+    def employee_ids(status):
+        response = client.get(reverse("api:employees"), {"status": status})
+        return {employee["id"] for employee in response.json()}
+
+    assert {current.id, leaving.id, former.id} <= employee_ids("all")
+    assert {current.id, leaving.id} <= employee_ids("active")
+    assert former.id not in employee_ids("active")
+    assert employee_ids("offboarded") == {former.id}
+
+    response = client.get(reverse("api:employees"), {"status": "unknown"})
+    assert response.status_code == 400
 
 
 @pytest.mark.django_db
