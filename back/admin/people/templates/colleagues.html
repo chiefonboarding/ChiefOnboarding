@@ -1,4 +1,5 @@
 {% extends 'admin_base.html' %}
+{% load crispy_forms_tags %}
 {% load i18n %}
 
 {% block actions %}
@@ -27,6 +28,16 @@
 {% block content %}
 <div class="col-12">
   <div class="card">
+    <div class="card-header">
+      <div class="row w-100 align-items-end">
+        <div class="col">
+          {% crispy filter.form %}
+        </div>
+        <div class="col-auto text-secondary mb-3">
+          {{ object_list|length }} / {{ paginator.count }}
+        </div>
+      </div>
+    </div>
     <div class="table-responsive">
       <table class="table card-table table-vcenter text-nowrap">
         <thead>
@@ -40,7 +51,7 @@
           {% for colleague in object_list %}
           <tr>
             <td>
-              {% include "_table_user.html" with user=colleague %}
+              {% include "_table_user.html" with user=colleague show_offboarded_badge=show_offboarded_badge %}
             </td>
             <td>
               {{ colleague.position }}

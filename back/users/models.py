@@ -42,7 +42,26 @@ class Department(models.Model):
         return "%s" % self.name
 
 
-class CustomUserManager(BaseUserManager):
+class UserQuerySet(models.QuerySet):
+    def active(self):
+        # Users without a termination date or with one that hasn't passed yet
+        return self.filter(
+            Q(termination_date__isnull=True)
+            | Q(termination_date__gte=datetime.now().date())
+        )
+
+    def offboarded(self):
+        return self.filter(termination_date__lt=datetime.now().date())
+
+    def filter_by_status(self, status):
+        if status == "active":
+            return self.active()
+        if status == "offboarded":
+            return self.offboarded()
+        return self
+
+
+class CustomUserManager(BaseUserManager.from_queryset(UserQuerySet)):
     def get_by_natural_key(self, email):
         # Make validation case sensitive
         return self.get(**{self.model.USERNAME_FIELD + "__iexact": email})
@@ -286,6 +305,13 @@ class User(AbstractBaseUser):
     @property
     def is_offboarding(self):
         return self.termination_date is not None
+
+    @property
+    def is_offboarded(self):
+        return (
+            self.termination_date is not None
+            and self.termination_date < datetime.now().date()
+        )
 
     @property
     def has_slack_account(self):

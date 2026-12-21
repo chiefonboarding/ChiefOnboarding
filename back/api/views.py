@@ -1,6 +1,7 @@
 from django.contrib.auth import get_user_model
 from django_q.tasks import async_task
 from rest_framework import generics, status
+from rest_framework.exceptions import ValidationError
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
@@ -116,11 +117,18 @@ class UserOffboardingView(APIView):
 
 class EmployeeView(generics.ListAPIView):
     """
-    API endpoint that lists all employees
+    API endpoint that lists all employees, optionally filtered by status
+    (`all`, `active` or `offboarded`)
     """
 
     queryset = User.objects.all().order_by("id")
     serializer_class = EmployeeSerializer
+
+    def get_queryset(self):
+        employee_status = self.request.query_params.get("status", "all")
+        if employee_status not in ["all", "active", "offboarded"]:
+            raise ValidationError({"status": "Must be one of: all, active, offboarded"})
+        return super().get_queryset().filter_by_status(employee_status)
 
 
 class SequenceView(generics.ListAPIView):
