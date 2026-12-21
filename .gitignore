@@ -1,6 +1,7 @@
 .env
 .idea
-dump.rdb
-data
 .idea/dataSources.local.xml
+.trunk
+data
+dump.rdb
 front/node_modules
