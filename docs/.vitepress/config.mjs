@@ -28,7 +28,8 @@ export default defineConfig({
         items: [
           {text: 'Docker', link: 'deployment/docker'},
           {text: 'Heroku', link: 'deployment/heroku'},
-          {text: 'Render', link: 'deployment/render'}
+          {text: 'Render', link: 'deployment/render'},
+          {text: 'Fly.io', link: 'deployment/fly'}
         ]
       },
       {
